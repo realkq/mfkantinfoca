@@ -1,0 +1,2905 @@
+{
+  "companies": [
+    {
+      "id": "mtsj0tz0zz55yp",
+      "percent": 10,
+      "name": "Hüseyin Karakaplan"
+    },
+    {
+      "percent": 2.5,
+      "name": "Özmumcu",
+      "id": "mtsjcgydaeli8p"
+    },
+    {
+      "name": "ÖMER PEYNİRCİ Haskar",
+      "id": "mtsjcm35l5epwz",
+      "percent": 3
+    },
+    {
+      "id": "mtsjcrqgrglzkl",
+      "name": "Yavuzer",
+      "percent": 4
+    },
+    {
+      "percent": 3,
+      "id": "mtsjcxa6ywfpy5",
+      "name": "Kuzenler"
+    },
+    {
+      "percent": 3,
+      "id": "mtsjd5k5ojzjpm",
+      "name": "Yunus Işık Yarımada"
+    },
+    {
+      "name": "Teksüt",
+      "percent": 3,
+      "id": "mtsjd9m6o6zfjz"
+    },
+    {
+      "id": "mtsjdi851veqkd",
+      "percent": 2,
+      "name": "SÜTAŞ SÜT ÜRÜNLERİ A.Ş."
+    },
+    {
+      "percent": 5,
+      "id": "mtsjdtemy8tsox",
+      "name": "Aysel Akın Lider Pazarlama"
+    },
+    {
+      "name": "Pınar Engin",
+      "id": "mtsje0qelzacie",
+      "percent": 2
+    },
+    {
+      "id": "mtsje67ht3asud",
+      "name": "Gülcay Deli",
+      "percent": 3
+    },
+    {
+      "name": "Yüksel Dağıtım",
+      "percent": 3,
+      "id": "mtsjecqeiedy1o"
+    },
+    {
+      "id": "mtsjej5tkyd644",
+      "percent": 3,
+      "name": "Özgür Güven"
+    },
+    {
+      "name": "Uludağ",
+      "percent": 2,
+      "id": "mtsjemaq5iwvj5"
+    },
+    {
+      "id": "mtsjers6r52enz",
+      "name": "TOMBUL TARIM GEMİ KUMANYA",
+      "percent": 3
+    },
+    {
+      "id": "mtsjexcu86h5yw",
+      "percent": 5,
+      "name": "Egeli Çorap"
+    },
+    {
+      "name": "Prenses Yağmur",
+      "id": "mtsjfbhteu17xs",
+      "percent": 3
+    }
+  ],
+  "invoices": [
+    {
+      "companyId": "mtsjcgydaeli8p",
+      "amount": 161758.88,
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "id": "mtsjfxnxy1bpy8"
+    },
+    {
+      "companyId": "mtsjcgydaeli8p",
+      "invoiceNo": "-",
+      "id": "mtsjg95wwk6lat",
+      "amount": 23266,
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 117547.28,
+      "id": "mtsjgo7bqdkpi6",
+      "invoiceNo": "-",
+      "companyId": "mtsjcgydaeli8p",
+      "date": "2026-08-31"
+    },
+    {
+      "date": "2026-08-31",
+      "invoiceNo": "-",
+      "companyId": "mtsj0tz0zz55yp",
+      "id": "mtsjiav6vy7jfm",
+      "amount": 28446.6
+    },
+    {
+      "date": "2026-08-31",
+      "amount": 31360.5,
+      "id": "mtsjiiyn0ciq47",
+      "companyId": "mtsj0tz0zz55yp",
+      "invoiceNo": "-"
+    },
+    {
+      "id": "mtslt48254qywp",
+      "companyId": "mtsj0tz0zz55yp",
+      "date": "2026-08-31",
+      "amount": 35274.2,
+      "invoiceNo": "-"
+    },
+    {
+      "invoiceNo": "-",
+      "companyId": "mtsj0tz0zz55yp",
+      "amount": 9918.2,
+      "date": "2026-08-31",
+      "id": "mtsltfxmellsk1"
+    },
+    {
+      "invoiceNo": "-",
+      "id": "mtsltpujjpw42r",
+      "amount": 61515.15,
+      "date": "2026-08-31",
+      "companyId": "mtsjcxa6ywfpy5"
+    },
+    {
+      "date": "2026-08-31",
+      "amount": 76168.42,
+      "invoiceNo": "-",
+      "companyId": "mtsjcxa6ywfpy5",
+      "id": "mtslu1bhy345m7"
+    },
+    {
+      "amount": 30139.19,
+      "invoiceNo": "-",
+      "companyId": "mtsjdtemy8tsox",
+      "date": "2026-08-31",
+      "id": "mtsludeifpjti6"
+    },
+    {
+      "invoiceNo": "-",
+      "companyId": "mtsjdtemy8tsox",
+      "date": "2026-08-31",
+      "id": "mtslunto2sx9hn",
+      "amount": 46526.91
+    },
+    {
+      "amount": 107627,
+      "date": "2026-08-31",
+      "id": "mtslv4r4hqk4s1",
+      "companyId": "mtsjdtemy8tsox",
+      "invoiceNo": "-"
+    },
+    {
+      "companyId": "mtsjdtemy8tsox",
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "id": "mtslvdv5lhu50u",
+      "amount": 12474.51
+    },
+    {
+      "companyId": "mtsjd9m6o6zfjz",
+      "id": "mtslwdhz11mahz",
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "amount": 94973.21
+    },
+    {
+      "companyId": "mtsjd9m6o6zfjz",
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "id": "mtslwnafz4re1s",
+      "amount": 46411.45
+    },
+    {
+      "companyId": "mtsjfbhteu17xs",
+      "amount": 76628.59,
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "id": "mtslwxdjimsv20"
+    },
+    {
+      "amount": 199978.08,
+      "id": "mtslxbeg09iygu",
+      "companyId": "mtsjd5k5ojzjpm",
+      "invoiceNo": "-",
+      "date": "2026-08-31"
+    },
+    {
+      "companyId": "mtsjd5k5ojzjpm",
+      "invoiceNo": "-",
+      "id": "mtsly2erud552r",
+      "amount": 97232.72,
+      "date": "2026-08-31"
+    },
+    {
+      "date": "2026-08-31",
+      "amount": 64454.37,
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mtslyceg6oc9cm",
+      "invoiceNo": "-"
+    },
+    {
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mtslysslckqj7u",
+      "date": "2026-08-31",
+      "invoiceNo": "-",
+      "amount": 56978.63
+    },
+    {
+      "id": "mtslzdbp2otmxd",
+      "date": "2026-08-31",
+      "amount": 85396.89,
+      "invoiceNo": "-",
+      "companyId": "mtsjd5k5ojzjpm"
+    },
+    {
+      "date": "2026-08-31",
+      "id": "mtslzmohoc7gte",
+      "invoiceNo": "-",
+      "companyId": "mtsjd5k5ojzjpm",
+      "amount": 56978.63
+    },
+    {
+      "id": "mtslzzkwmkxvlk",
+      "invoiceNo": "-",
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-08-31",
+      "amount": 64313.15
+    },
+    {
+      "date": "2026-08-31",
+      "id": "mtsm09ly93ze0n",
+      "companyId": "mtsjdi851veqkd",
+      "amount": 20592.15,
+      "invoiceNo": "-"
+    },
+    {
+      "amount": 8379.06,
+      "id": "mtsm0mnr4ig542",
+      "date": "2026-08-31",
+      "companyId": "mtsjdi851veqkd",
+      "invoiceNo": "-"
+    },
+    {
+      "id": "mtsm0vsdw6zplv",
+      "date": "2026-08-31",
+      "invoiceNo": "-",
+      "companyId": "mtsjdi851veqkd",
+      "amount": 9895
+    },
+    {
+      "companyId": "mtsje0qelzacie",
+      "date": "2026-08-31",
+      "amount": 33454.01,
+      "invoiceNo": "-",
+      "id": "mtsm14l2649jxj"
+    },
+    {
+      "amount": 75370.38,
+      "id": "mtsm1f6a5q72xv",
+      "invoiceNo": "-",
+      "companyId": "mtsje0qelzacie",
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 67500.83,
+      "invoiceNo": "-",
+      "id": "mtsm1nznasv5as",
+      "date": "2026-08-31",
+      "companyId": "mtsje0qelzacie"
+    },
+    {
+      "companyId": "mtsjf57urnlprh",
+      "id": "mtsm1x7f2tx1d9",
+      "invoiceNo": "-",
+      "amount": 54501.22,
+      "date": "2026-08-31"
+    },
+    {
+      "date": "2026-08-31",
+      "amount": 38207.69,
+      "id": "mtsm2yvmdx2sm0",
+      "companyId": "mtsjf57urnlprh",
+      "invoiceNo": "-"
+    },
+    {
+      "invoiceNo": "-",
+      "id": "mtsm3eszdsu1ke",
+      "date": "2026-08-31",
+      "companyId": "mtsjcm35l5epwz",
+      "amount": 8769.55
+    },
+    {
+      "amount": 72551.85,
+      "invoiceNo": "-",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mtsm3n0rx29mt0",
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 36402.64,
+      "invoiceNo": "-",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mtsm3vvn2754xu",
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 76632.58,
+      "id": "mtsm45b7gp9nqq",
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "-",
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 46805.69,
+      "invoiceNo": "-",
+      "companyId": "mtsjcm35l5epwz",
+      "date": "2026-08-31",
+      "id": "mtsm4n946el520"
+    },
+    {
+      "amount": 65902.16,
+      "id": "mtsm595axyw05h",
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "-",
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 23304.75,
+      "id": "mtsm5jcgri983f",
+      "companyId": "mtsjcm35l5epwz",
+      "date": "2026-08-31",
+      "invoiceNo": "-"
+    },
+    {
+      "invoiceNo": "-",
+      "companyId": "mtsjcm35l5epwz",
+      "amount": 103524.92,
+      "date": "2026-08-31",
+      "id": "mtsm5rf0oc3ta7"
+    },
+    {
+      "invoiceNo": "-",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mtsm62yiyo4zrj",
+      "date": "2026-08-31",
+      "amount": 13089.6
+    },
+    {
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "-",
+      "id": "mtsm6a782ttsl6",
+      "amount": 19474.43,
+      "date": "2026-08-31"
+    },
+    {
+      "invoiceNo": "-",
+      "amount": 45743.29,
+      "id": "mtsm6nv3hl33xh",
+      "date": "2026-08-31",
+      "companyId": "mtsje67ht3asud"
+    },
+    {
+      "amount": 69538.42,
+      "companyId": "mtsje67ht3asud",
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "id": "mtsm73klmiqbcv"
+    },
+    {
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "companyId": "mtsje67ht3asud",
+      "amount": 26421.29,
+      "id": "mtsm7d03znh6km"
+    },
+    {
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "companyId": "mtsjecqeiedy1o",
+      "id": "mtsm7m14xodm6y",
+      "amount": 61607.21
+    },
+    {
+      "date": "2026-08-10",
+      "companyId": "mtsjers6r52enz",
+      "id": "mtsm818sau74me",
+      "invoiceNo": "0188",
+      "amount": 114829.51
+    },
+    {
+      "id": "mtsm8cavqucw13",
+      "companyId": "mtsjers6r52enz",
+      "date": "2026-08-18",
+      "invoiceNo": "0193",
+      "amount": 44630.7
+    },
+    {
+      "invoiceNo": "-",
+      "companyId": "mtsjej5tkyd644",
+      "id": "mtsm8nmq5fvj5c",
+      "amount": 37138.96,
+      "date": "2026-08-31"
+    },
+    {
+      "companyId": "mtsjej5tkyd644",
+      "invoiceNo": "-",
+      "amount": 8425.44,
+      "date": "2026-08-31",
+      "id": "mtsm90ocyyy2f6"
+    },
+    {
+      "amount": 12940.99,
+      "invoiceNo": "-",
+      "companyId": "mtsjej5tkyd644",
+      "date": "2026-08-31",
+      "id": "mtsm9a5kz5ic3u"
+    },
+    {
+      "date": "2026-08-31",
+      "companyId": "mtsjej5tkyd644",
+      "amount": 22005.38,
+      "id": "mtsm9s8h44homi",
+      "invoiceNo": "-"
+    },
+    {
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "id": "mtsma1cdibhtcu",
+      "companyId": "mtsjej5tkyd644",
+      "amount": 29073.64
+    },
+    {
+      "id": "mtsmaa8ti15ct5",
+      "invoiceNo": "-",
+      "amount": 36065.08,
+      "date": "2026-08-31",
+      "companyId": "mtsjej5tkyd644"
+    },
+    {
+      "amount": 21886.4,
+      "companyId": "mtsjej5tkyd644",
+      "invoiceNo": "-",
+      "id": "mtsmaqsc7a7vro",
+      "date": "2026-08-31"
+    },
+    {
+      "invoiceNo": "-",
+      "companyId": "mtsjej5tkyd644",
+      "id": "mtsmb4imcwhbb0",
+      "date": "2026-08-31",
+      "amount": 34985.39
+    },
+    {
+      "id": "mtsmbg3giyqre6",
+      "invoiceNo": "-",
+      "amount": 50114.55,
+      "date": "2026-08-31",
+      "companyId": "mtsjemaq5iwvj5"
+    },
+    {
+      "id": "mtsmbpwvxk3vrd",
+      "invoiceNo": "-",
+      "amount": 38827.53,
+      "companyId": "mtsjemaq5iwvj5",
+      "date": "2026-08-31"
+    },
+    {
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "companyId": "mtsjemaq5iwvj5",
+      "id": "mtsmc099djsl5m",
+      "amount": 40907.64
+    },
+    {
+      "companyId": "mtsjemaq5iwvj5",
+      "invoiceNo": "-",
+      "id": "mtsmc9liivej7w",
+      "date": "2026-08-31",
+      "amount": 39042.28
+    },
+    {
+      "id": "mtsmclw7g867ue",
+      "amount": 71747.27,
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "companyId": "mtsjemaq5iwvj5"
+    },
+    {
+      "id": "mtsmcz26h0ts5x",
+      "amount": 136179.15,
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "-",
+      "date": "2026-08-31"
+    },
+    {
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "-",
+      "id": "mtsmdar2demfil",
+      "amount": 115936.04,
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 98570.8,
+      "invoiceNo": "-",
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mtsmdjzu9gk6bk",
+      "date": "2026-08-31"
+    },
+    {
+      "id": "mtsmdstu5n60n6",
+      "invoiceNo": "-",
+      "companyId": "mtsjcrqgrglzkl",
+      "date": "2026-08-31",
+      "amount": 1535.81
+    },
+    {
+      "amount": 83437.49,
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "-",
+      "id": "mtsme23qbko93l",
+      "date": "2026-08-31"
+    },
+    {
+      "amount": 55318.72,
+      "id": "mtsme9fjklp36z",
+      "invoiceNo": "-",
+      "companyId": "mtsjcrqgrglzkl",
+      "date": "2026-08-31"
+    },
+    {
+      "invoiceNo": "-",
+      "amount": 89524.33,
+      "companyId": "mtsjcrqgrglzkl",
+      "date": "2026-08-31",
+      "id": "mtsmejzlyq13l6"
+    },
+    {
+      "companyId": "mtsjexcu86h5yw",
+      "invoiceNo": "-",
+      "date": "2026-08-31",
+      "amount": 58330.01,
+      "id": "mtsmewh62asnur"
+    },
+    {
+      "companyId": "mtsjexcu86h5yw",
+      "invoiceNo": "-",
+      "id": "mtsmf4ba24a2ge",
+      "date": "2026-08-31",
+      "amount": 49649.8
+    },
+    {
+      "date": "2026-08-31",
+      "id": "mtsmfd2k3vvb27",
+      "invoiceNo": "-",
+      "amount": 2040,
+      "companyId": "mtsjexcu86h5yw"
+    },
+    {
+      "amount": 11391.6,
+      "date": "2026-08-31",
+      "invoiceNo": "-",
+      "id": "mtsmfk5psui0ad",
+      "companyId": "mtsjf57urnlprh"
+    },
+    {
+      "date": "2026-09-01",
+      "id": "mtsmfy9qim4na9",
+      "invoiceNo": "0370",
+      "amount": 23375.44,
+      "companyId": "mtsjej5tkyd644"
+    },
+    {
+      "companyId": "mtsjdi851veqkd",
+      "date": "2026-09-01",
+      "amount": 21231.45,
+      "invoiceNo": "5053",
+      "id": "mtsmg92nadczmt"
+    },
+    {
+      "date": "2026-09-01",
+      "amount": 73649.62,
+      "id": "mtsmgsdzkui3ou",
+      "companyId": "mtsjemaq5iwvj5",
+      "invoiceNo": "23423"
+    },
+    {
+      "id": "mtsmh6tnrdt0sx",
+      "date": "2026-09-01",
+      "companyId": "mtsjd5k5ojzjpm",
+      "amount": 178979.5,
+      "invoiceNo": "1265"
+    },
+    {
+      "date": "2026-09-01",
+      "id": "mtsmhi3kvznp6c",
+      "invoiceNo": "0742",
+      "companyId": "mtsjd9m6o6zfjz",
+      "amount": 85293.08
+    },
+    {
+      "amount": 134143.56,
+      "companyId": "mtsjcgydaeli8p",
+      "id": "mtsmhwwr9wwwi3",
+      "invoiceNo": "8844",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "mtsmi7v6j6iwdd",
+      "date": "2026-09-02",
+      "invoiceNo": "8841",
+      "amount": 137081.08,
+      "companyId": "mtsjcgydaeli8p"
+    },
+    {
+      "id": "mtsmikh78fq6k3",
+      "amount": 118976.2,
+      "date": "2026-09-02",
+      "invoiceNo": "8842",
+      "companyId": "mtsjcgydaeli8p"
+    },
+    {
+      "companyId": "mtsjcxa6ywfpy5",
+      "amount": 61401.91,
+      "invoiceNo": "1189",
+      "id": "mtsmiwsmn6aq2i",
+      "date": "2026-09-02"
+    },
+    {
+      "date": "2026-09-02",
+      "amount": 119104.6,
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "0371",
+      "id": "mtsmj6h2m7l6n4"
+    },
+    {
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-09-03",
+      "amount": 60383.37,
+      "invoiceNo": "1279",
+      "id": "mtsmjgi46etuhq"
+    },
+    {
+      "amount": 43758.25,
+      "companyId": "mtsj0tz0zz55yp",
+      "date": "2026-09-03",
+      "id": "mtsmjusmd80ayv",
+      "invoiceNo": "2256"
+    },
+    {
+      "amount": 30943.57,
+      "date": "2026-09-03",
+      "companyId": "mtsje0qelzacie",
+      "invoiceNo": "0298",
+      "id": "mtsmkv6iru9vie"
+    },
+    {
+      "date": "2026-09-02",
+      "id": "mtsmleoxjd03s9",
+      "amount": 125610.33,
+      "invoiceNo": "0370",
+      "companyId": "mtsjcrqgrglzkl"
+    },
+    {
+      "invoiceNo": "2000",
+      "amount": 47666.98,
+      "companyId": "mtsjcm35l5epwz",
+      "date": "2026-09-03",
+      "id": "mtsmlu4ogm19t4"
+    },
+    {
+      "amount": 47196.24,
+      "invoiceNo": "2001",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mtsmm5247upjr9",
+      "date": "2026-09-03"
+    },
+    {
+      "invoiceNo": "2002",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mtsmmgvb3okd12",
+      "date": "2026-09-03",
+      "amount": 38474.29
+    },
+    {
+      "amount": 75119.53,
+      "id": "mtsmn1jgbi0xbb",
+      "date": "2026-09-03",
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "2003"
+    },
+    {
+      "invoiceNo": "0009",
+      "companyId": "mtsjdtemy8tsox",
+      "date": "2026-09-01",
+      "amount": 36801.27,
+      "id": "mtsmnlz0kq8z3e"
+    },
+    {
+      "id": "mtsmnzj77gjgp4",
+      "amount": 8296.24,
+      "invoiceNo": "0380",
+      "date": "2026-09-04",
+      "companyId": "mtsjexcu86h5yw"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "mtsmo9qs1sjyzi",
+      "amount": 700,
+      "companyId": "mtsjexcu86h5yw",
+      "invoiceNo": "0379"
+    },
+    {
+      "id": "mtsmolxaznxy32",
+      "date": "2026-09-04",
+      "companyId": "mtsjexcu86h5yw",
+      "invoiceNo": "0381",
+      "amount": 117873.38
+    },
+    {
+      "date": "2026-09-04",
+      "amount": 77768.14,
+      "id": "mtsmoyfvtc53n7",
+      "companyId": "mtsje67ht3asud",
+      "invoiceNo": "0433"
+    },
+    {
+      "companyId": "mtsjej5tkyd644",
+      "amount": 19502.69,
+      "date": "2026-09-07",
+      "invoiceNo": "0379",
+      "id": "mtsmpdl4a6ppb2"
+    },
+    {
+      "companyId": "mtsjemaq5iwvj5",
+      "invoiceNo": "24118",
+      "amount": 23478.35,
+      "date": "2026-09-08",
+      "id": "mtt0z7yif4icfv"
+    },
+    {
+      "amount": 18202.31,
+      "id": "mtt108smw1xdu0",
+      "date": "2026-09-08",
+      "companyId": "mtsjdi851veqkd",
+      "invoiceNo": "36150"
+    },
+    {
+      "invoiceNo": "1306",
+      "amount": 107214.47,
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-09-08",
+      "id": "mtt10qq5wzhnhe"
+    },
+    {
+      "companyId": "mtsje0qelzacie",
+      "invoiceNo": "0308",
+      "id": "mttw753mjgk1f9",
+      "amount": 33750.41,
+      "date": "2026-09-08"
+    },
+    {
+      "companyId": "mtsje0qelzacie",
+      "amount": 99466.42,
+      "invoiceNo": "0309",
+      "id": "mttw7w48ujtuhh",
+      "date": "2026-09-08"
+    },
+    {
+      "companyId": "mtsjd9m6o6zfjz",
+      "date": "2026-09-08",
+      "id": "mttyl6bvm8jl80",
+      "invoiceNo": "0766",
+      "amount": 75770.99
+    },
+    {
+      "amount": 54050,
+      "id": "mtvf76cfsvbkct",
+      "invoiceNo": "0381",
+      "companyId": "mtsjcrqgrglzkl",
+      "date": "2026-09-09"
+    },
+    {
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "0382",
+      "date": "2026-09-10",
+      "amount": 61684.36,
+      "id": "mtvf80ntislbqe"
+    },
+    {
+      "amount": 32666.77,
+      "companyId": "mtsjexcu86h5yw",
+      "invoiceNo": "0394",
+      "id": "mtvzg1abdzplyj",
+      "date": "2026-09-10"
+    },
+    {
+      "invoiceNo": "0455",
+      "companyId": "mtsje67ht3asud",
+      "date": "2026-09-15",
+      "amount": 44552.79,
+      "id": "mu3tz2txn2s6x3"
+    },
+    {
+      "date": "2026-09-14",
+      "invoiceNo": "0039",
+      "companyId": "mtsjdtemy8tsox",
+      "id": "mu3u0j8svvxezm",
+      "amount": 28642.95
+    },
+    {
+      "amount": 6264.35,
+      "invoiceNo": "37261",
+      "date": "2026-09-15",
+      "companyId": "mtsjdi851veqkd",
+      "id": "mu3u1m0sbnl3lq"
+    },
+    {
+      "date": "2026-09-14",
+      "companyId": "mtsjdtemy8tsox",
+      "id": "mu3u422d5jxhwn",
+      "invoiceNo": "0093",
+      "amount": 28155.57
+    },
+    {
+      "date": "2026-09-14",
+      "amount": 8347.32,
+      "id": "mu3u5uz96ie58i",
+      "companyId": "mtsjej5tkyd644",
+      "invoiceNo": "0390"
+    },
+    {
+      "date": "2026-09-14",
+      "companyId": "mtsjd5k5ojzjpm",
+      "invoiceNo": "1331",
+      "id": "mu3u79lhxnlvl8",
+      "amount": 89097.75
+    },
+    {
+      "date": "2026-09-10",
+      "amount": 39831.12,
+      "id": "mu3u8qf9ntunrh",
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "2081"
+    },
+    {
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "2080",
+      "amount": 48534.93,
+      "date": "2026-09-10",
+      "id": "mu3u9p9hgvlyad"
+    },
+    {
+      "invoiceNo": "0394",
+      "id": "mu3uajlpeqfzgo",
+      "date": "2026-09-10",
+      "companyId": "mtsjexcu86h5yw",
+      "amount": 32666.77
+    },
+    {
+      "amount": 61684.36,
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mu3uc86l413aw7",
+      "invoiceNo": "0382",
+      "date": "2026-09-09"
+    },
+    {
+      "companyId": "mtsje67ht3asud",
+      "id": "mu3udngl7kj36c",
+      "date": "2026-09-08",
+      "invoiceNo": "0443",
+      "amount": 26280.23
+    },
+    {
+      "invoiceNo": "2291",
+      "date": "2026-09-09",
+      "amount": 31306.5,
+      "id": "mu3uezhpygfix6",
+      "companyId": "mtsj0tz0zz55yp"
+    },
+    {
+      "amount": 68929.53,
+      "id": "mu3ug65ym3f9zj",
+      "invoiceNo": "0091",
+      "companyId": "mtsjdtemy8tsox",
+      "date": "2026-09-09"
+    },
+    {
+      "amount": 39462.2,
+      "id": "mu5x6nk5kbo05g",
+      "invoiceNo": "2341",
+      "date": "2026-09-16",
+      "companyId": "mtsj0tz0zz55yp"
+    },
+    {
+      "invoiceNo": "0790",
+      "id": "mu5x7g6axlfhbl",
+      "amount": 63674.3,
+      "companyId": "mtsjd9m6o6zfjz",
+      "date": "2026-09-15"
+    },
+    {
+      "amount": 1737.48,
+      "id": "mu72ch6bikkam0",
+      "date": "2026-09-18",
+      "invoiceNo": "25440",
+      "companyId": "mtsjemaq5iwvj5"
+    },
+    {
+      "id": "mu72cvc1ngsvgc",
+      "amount": 52001.93,
+      "companyId": "mtsjcm35l5epwz",
+      "date": "2026-09-17",
+      "invoiceNo": "2147"
+    },
+    {
+      "invoiceNo": "2146",
+      "date": "2026-09-17",
+      "id": "mu72d8skweez7a",
+      "amount": 39374.52,
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "invoiceNo": "0392",
+      "amount": 71535.9,
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mu72e4n4wf4d56",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "mu72efgk813ccm",
+      "amount": 76278.3,
+      "date": "2026-09-18",
+      "invoiceNo": "0393",
+      "companyId": "mtsjcrqgrglzkl"
+    },
+    {
+      "date": "2026-09-18",
+      "amount": 28977.07,
+      "invoiceNo": "1375",
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mu72ev8dblh98l"
+    },
+    {
+      "companyId": "mtsjej5tkyd644",
+      "amount": 16202.19,
+      "invoiceNo": "0400",
+      "id": "mubchwsprgci5c",
+      "date": "2026-09-19"
+    },
+    {
+      "amount": 88963.64,
+      "date": "2026-09-21",
+      "id": "mubciehsleix18",
+      "invoiceNo": "1262",
+      "companyId": "mtsjcxa6ywfpy5"
+    },
+    {
+      "invoiceNo": "0224",
+      "companyId": "mtsjers6r52enz",
+      "amount": 75096.45,
+      "date": "2026-09-21",
+      "id": "mubciz5tg0prp4"
+    },
+    {
+      "date": "2026-09-23",
+      "invoiceNo": "1389",
+      "amount": 85146.46,
+      "id": "mudz8o9vr3rxsr",
+      "companyId": "mtsjd5k5ojzjpm"
+    },
+    {
+      "companyId": "mtsjemaq5iwvj5",
+      "date": "2026-09-22",
+      "invoiceNo": "25591",
+      "amount": 18570.5,
+      "id": "mudz9ktfgcg7ta"
+    },
+    {
+      "id": "mudzae1lplbrnt",
+      "amount": 13225.7,
+      "invoiceNo": "38461",
+      "date": "2026-09-22",
+      "companyId": "mtsjdi851veqkd"
+    },
+    {
+      "date": "2026-09-22",
+      "amount": 30966.4,
+      "invoiceNo": "0471",
+      "id": "mudzatde6lni76",
+      "companyId": "mtsje67ht3asud"
+    },
+    {
+      "date": "2026-08-25",
+      "invoiceNo": "0203",
+      "amount": 99023.25,
+      "id": "mudzdup7q3ebbz",
+      "companyId": "mtsjers6r52enz"
+    },
+    {
+      "id": "mue26enzfxbq80",
+      "invoiceNo": "0814",
+      "amount": 24312.53,
+      "date": "2026-09-22",
+      "companyId": "mtsjd9m6o6zfjz"
+    },
+    {
+      "date": "2026-09-23",
+      "invoiceNo": "2385",
+      "id": "mue26trqlw9b2e",
+      "amount": 18255.75,
+      "companyId": "mtsj0tz0zz55yp"
+    },
+    {
+      "invoiceNo": "9633",
+      "amount": 256484.96,
+      "companyId": "mtsjcgydaeli8p",
+      "id": "mufctxid2trjjy",
+      "date": "2026-09-23"
+    },
+    {
+      "invoiceNo": "0327",
+      "amount": 67393.41,
+      "companyId": "mtsje0qelzacie",
+      "id": "mujefde5qa0cwn",
+      "date": "2026-09-25"
+    },
+    {
+      "invoiceNo": "1433",
+      "id": "murcvzz392roe3",
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-10-01",
+      "amount": 154953.01
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 38520.21,
+      "invoiceNo": "0828",
+      "id": "murcwftx65z3q3",
+      "companyId": "mtsjd9m6o6zfjz"
+    },
+    {
+      "companyId": "mtsjemaq5iwvj5",
+      "amount": 2361.96,
+      "invoiceNo": "26741",
+      "id": "murcwv5iih5fb9",
+      "date": "2026-10-02"
+    },
+    {
+      "amount": 46344.72,
+      "id": "murcxf55g9yx3s",
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "2231",
+      "date": "2026-10-01"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 29692.25,
+      "id": "murcxqa0dyd9rx",
+      "invoiceNo": "2227",
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 75572.79,
+      "invoiceNo": "2229",
+      "id": "murcxysx3x4u3t",
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "companyId": "mtsjcm35l5epwz",
+      "date": "2026-10-01",
+      "amount": 57732.39,
+      "invoiceNo": "2228",
+      "id": "murcybbp3kgeae"
+    },
+    {
+      "invoiceNo": "2436",
+      "date": "2026-10-02",
+      "companyId": "mtsj0tz0zz55yp",
+      "amount": 16917.5,
+      "id": "murcyw4eivmt9g"
+    },
+    {
+      "invoiceNo": "0238",
+      "id": "muwdntuhwd5pgy",
+      "companyId": "mtsjers6r52enz",
+      "amount": 75695.91,
+      "date": "2026-10-06"
+    },
+    {
+      "invoiceNo": "0431",
+      "companyId": "mtsjexcu86h5yw",
+      "date": "2026-10-06",
+      "amount": 75098.76,
+      "id": "muwvlcnxf8gqjw"
+    },
+    {
+      "companyId": "mtsjexcu86h5yw",
+      "date": "2026-10-05",
+      "invoiceNo": "0429",
+      "amount": 74779.39,
+      "id": "muwvlkhy7dlvov"
+    },
+    {
+      "invoiceNo": "0430",
+      "date": "2026-10-06",
+      "companyId": "mtsjexcu86h5yw",
+      "id": "muwvmbsrweyqib",
+      "amount": 108912.47
+    },
+    {
+      "id": "muwvnfg62mwfz6",
+      "invoiceNo": "0419",
+      "companyId": "mtsjcrqgrglzkl",
+      "date": "2026-10-05",
+      "amount": 149591.17
+    },
+    {
+      "amount": 18229.79,
+      "date": "2026-10-06",
+      "invoiceNo": "40906",
+      "companyId": "mtsjdi851veqkd",
+      "id": "muwvnzy3q82r7f"
+    },
+    {
+      "date": "2026-10-06",
+      "id": "muwvpxq85vfz9r",
+      "amount": 106857,
+      "companyId": "mtsje67ht3asud",
+      "invoiceNo": "0497"
+    },
+    {
+      "date": "2026-10-06",
+      "amount": 18649.24,
+      "companyId": "mtsjdtemy8tsox",
+      "id": "muwvuy7kbndvh6",
+      "invoiceNo": "0101"
+    },
+    {
+      "invoiceNo": "0420",
+      "companyId": "mtsjcrqgrglzkl",
+      "amount": 115830.09,
+      "id": "muwvvdluu7eq99",
+      "date": "2026-10-05"
+    },
+    {
+      "id": "muwvwpb62cv1nu",
+      "invoiceNo": "1466",
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-10-06",
+      "amount": 49500.03
+    },
+    {
+      "date": "2026-10-05",
+      "id": "muwvxegx903qf6",
+      "amount": 14997.19,
+      "invoiceNo": "26791",
+      "companyId": "mtsjemaq5iwvj5"
+    },
+    {
+      "id": "muwvxxsf1oqgev",
+      "invoiceNo": "0046",
+      "companyId": "mtsjdtemy8tsox",
+      "amount": 84098.11,
+      "date": "2026-10-04"
+    },
+    {
+      "id": "muxzrjy0siyp8p",
+      "date": "2026-10-06",
+      "amount": 47291.74,
+      "companyId": "mtsjcxa6ywfpy5",
+      "invoiceNo": "0430"
+    },
+    {
+      "invoiceNo": "10360",
+      "date": "2026-10-12",
+      "id": "mv6my4ovqznukb",
+      "companyId": "mtsjcgydaeli8p",
+      "amount": 178632
+    },
+    {
+      "companyId": "mtsjcgydaeli8p",
+      "invoiceNo": "10358",
+      "date": "2026-10-12",
+      "id": "mv6mycvm2rqqxt",
+      "amount": 226406.3
+    },
+    {
+      "amount": 44258.4,
+      "id": "mv6mym7g6eipwb",
+      "invoiceNo": "10359",
+      "date": "2026-10-12",
+      "companyId": "mtsjcgydaeli8p"
+    },
+    {
+      "invoiceNo": "1506",
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mv7q9g2p7a4lda",
+      "date": "2026-10-13",
+      "amount": 99499.95
+    },
+    {
+      "companyId": "mtsje67ht3asud",
+      "date": "2026-10-13",
+      "invoiceNo": "0509",
+      "id": "mv7q9se673ern2",
+      "amount": 46356.94
+    },
+    {
+      "invoiceNo": "42232",
+      "id": "mv7qaet15z7cw5",
+      "companyId": "mtsjdi851veqkd",
+      "date": "2026-10-13",
+      "amount": 6258.36
+    },
+    {
+      "id": "mv7qb0xtcx6nkn",
+      "companyId": "mtsje67ht3asud",
+      "amount": 4141,
+      "date": "2026-10-12",
+      "invoiceNo": "0508"
+    },
+    {
+      "companyId": "mtsjexcu86h5yw",
+      "amount": 112396.06,
+      "date": "2026-10-09",
+      "invoiceNo": "0442",
+      "id": "mv7qbwy5o95aj8"
+    },
+    {
+      "invoiceNo": "0433",
+      "date": "2026-10-09",
+      "companyId": "mtsjej5tkyd644",
+      "amount": 13161.14,
+      "id": "mv7qcs5dcuhcos"
+    },
+    {
+      "amount": 40811.85,
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "2318",
+      "id": "mv7qd7lxie94xk",
+      "date": "2026-10-08"
+    },
+    {
+      "date": "2026-10-08",
+      "id": "mv7qe3axngpkdx",
+      "companyId": "mtsje0qelzacie",
+      "amount": 83806.47,
+      "invoiceNo": "0346"
+    },
+    {
+      "date": "2026-10-07",
+      "id": "mv7qew97xbvwla",
+      "invoiceNo": "2464",
+      "companyId": "mtsj0tz0zz55yp",
+      "amount": 10327.25
+    },
+    {
+      "amount": 39773.79,
+      "date": "2026-10-07",
+      "id": "mv7qfe4uz33itf",
+      "companyId": "mtsjd9m6o6zfjz",
+      "invoiceNo": "0848"
+    },
+    {
+      "date": "2026-10-16",
+      "invoiceNo": "0110",
+      "id": "mvc5c4898vcbox",
+      "amount": 31870.71,
+      "companyId": "mtsjdtemy8tsox"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "mvc5clch6m52qg",
+      "invoiceNo": "0446",
+      "amount": 3727.26,
+      "companyId": "mtsjej5tkyd644"
+    },
+    {
+      "amount": 1737.48,
+      "id": "mvc5d6v2dcbw5f",
+      "companyId": "mtsjemaq5iwvj5",
+      "invoiceNo": "27910",
+      "date": "2026-10-16"
+    },
+    {
+      "date": "2026-10-14",
+      "id": "mvc5e2dpcitg2o",
+      "invoiceNo": "2510",
+      "amount": 8913.25,
+      "companyId": "mtsj0tz0zz55yp"
+    },
+    {
+      "date": "2026-10-13",
+      "amount": 71663.38,
+      "invoiceNo": "0432",
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mvc5enlfbp5se2"
+    },
+    {
+      "id": "mvc5ewu2mhuuaw",
+      "amount": 55980.03,
+      "date": "2026-10-13",
+      "invoiceNo": "0433",
+      "companyId": "mtsjcrqgrglzkl"
+    },
+    {
+      "date": "2026-10-13",
+      "amount": 40462.98,
+      "id": "mvc5fcaec7mbwq",
+      "companyId": "mtsjd9m6o6zfjz",
+      "invoiceNo": "0870"
+    },
+    {
+      "invoiceNo": "27972",
+      "amount": 48344.89,
+      "companyId": "mtsjemaq5iwvj5",
+      "date": "2026-10-19",
+      "id": "mvm519whodlmxh"
+    },
+    {
+      "invoiceNo": "1538",
+      "amount": 82838.35,
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mvm51sfxqpugzs",
+      "date": "2026-10-20"
+    },
+    {
+      "date": "2026-10-20",
+      "amount": 8690.42,
+      "companyId": "mtsjdi851veqkd",
+      "invoiceNo": "43469",
+      "id": "mvm527if7nx8w6"
+    },
+    {
+      "amount": 21027.71,
+      "invoiceNo": "0245",
+      "id": "mvm52ppv0fb1xy",
+      "date": "2026-10-21",
+      "companyId": "mtsjers6r52enz"
+    },
+    {
+      "amount": 61517.49,
+      "invoiceNo": "0898",
+      "companyId": "mtsjd9m6o6zfjz",
+      "date": "2026-10-20",
+      "id": "mvm53bkx2d39b2"
+    },
+    {
+      "invoiceNo": "2553",
+      "companyId": "mtsj0tz0zz55yp",
+      "id": "mvm53mluvolio6",
+      "date": "2026-10-21",
+      "amount": 16952.85
+    },
+    {
+      "amount": 41635.21,
+      "id": "mvm546f0v585e6",
+      "companyId": "mtsje0qelzacie",
+      "invoiceNo": "0366",
+      "date": "2026-10-22"
+    },
+    {
+      "amount": 44750.79,
+      "invoiceNo": "2433",
+      "date": "2026-10-22",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mvm54t65hbghyj"
+    },
+    {
+      "companyId": "mtsjemaq5iwvj5",
+      "invoiceNo": "28394",
+      "date": "2026-10-23",
+      "amount": 1130.49,
+      "id": "mvm557z0379tug"
+    },
+    {
+      "id": "mvm55rab2wr7dq",
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "2436",
+      "amount": 42224.65,
+      "date": "2026-10-22"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 49562.05,
+      "companyId": "mtsje67ht3asud",
+      "id": "mvm5695mtr9a46",
+      "invoiceNo": "0538"
+    },
+    {
+      "id": "mvm56x5ky6l5zy",
+      "amount": 24504.59,
+      "companyId": "mtsjcm35l5epwz",
+      "invoiceNo": "2437",
+      "date": "2026-10-22"
+    },
+    {
+      "amount": 59752.91,
+      "date": "2026-10-22",
+      "id": "mvm57e9pjry26e",
+      "invoiceNo": "2435",
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "id": "mvm57ui1617ph3",
+      "date": "2026-10-23",
+      "companyId": "mtsjej5tkyd644",
+      "amount": 8743.1,
+      "invoiceNo": "0458"
+    },
+    {
+      "companyId": "mtsje0qelzacie",
+      "invoiceNo": "0370",
+      "date": "2026-10-23",
+      "id": "mvm58egznjicnt",
+      "amount": 19797.8
+    },
+    {
+      "date": "2026-10-27",
+      "companyId": "mtsje67ht3asud",
+      "amount": 3547.08,
+      "id": "mvqp6i9q62fnj6",
+      "invoiceNo": "0542"
+    },
+    {
+      "companyId": "mtsjdtemy8tsox",
+      "invoiceNo": "0114",
+      "amount": 80290.96,
+      "date": "2026-10-27",
+      "id": "mvqp6uylrz159k"
+    },
+    {
+      "companyId": "mtsjdi851veqkd",
+      "id": "mvqp78n35qvvcs",
+      "date": "2026-10-27",
+      "amount": 7471.2,
+      "invoiceNo": "44606"
+    },
+    {
+      "id": "mvqp7kcumd2ewm",
+      "date": "2026-10-27",
+      "invoiceNo": "1567",
+      "amount": 38378.43,
+      "companyId": "mtsjd5k5ojzjpm"
+    },
+    {
+      "amount": 2103.58,
+      "date": "2026-10-30",
+      "id": "mw67ghwgjovlnm",
+      "invoiceNo": "0468",
+      "companyId": "mtsjej5tkyd644"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "mw67h0gypcj0dm",
+      "amount": 29517.25,
+      "companyId": "mtsj0tz0zz55yp",
+      "invoiceNo": "0422"
+    },
+    {
+      "amount": 7776,
+      "companyId": "mtsjcgydaeli8p",
+      "invoiceNo": "11059",
+      "id": "mw67hqruhia3g4",
+      "date": "2026-11-02"
+    },
+    {
+      "amount": 143517.2,
+      "id": "mw67hzvflypcbw",
+      "date": "2026-11-02",
+      "invoiceNo": "11060",
+      "companyId": "mtsjcgydaeli8p"
+    },
+    {
+      "invoiceNo": "11058",
+      "companyId": "mtsjcgydaeli8p",
+      "date": "2026-11-02",
+      "amount": 155018.88,
+      "id": "mw67ifg5qy2q6z"
+    },
+    {
+      "date": "2026-11-03",
+      "id": "mw67ixrb7d5dyh",
+      "amount": 204225.02,
+      "companyId": "mtsjd5k5ojzjpm",
+      "invoiceNo": "1593"
+    },
+    {
+      "date": "2026-11-03",
+      "invoiceNo": "28965",
+      "companyId": "mtsjemaq5iwvj5",
+      "id": "mw67jdyffmx04a",
+      "amount": 56592.71
+    },
+    {
+      "invoiceNo": "45731",
+      "id": "mw67jq5tmor15u",
+      "date": "2026-11-03",
+      "companyId": "mtsjdi851veqkd",
+      "amount": 15572.22
+    },
+    {
+      "invoiceNo": "11061",
+      "amount": 83667.9,
+      "companyId": "mtsjcgydaeli8p",
+      "id": "mw67kj2cjezb86",
+      "date": "2026-11-02"
+    },
+    {
+      "id": "mw67lb7dhspmqx",
+      "amount": 84938.5,
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "0459",
+      "date": "2026-11-03"
+    },
+    {
+      "amount": 29983.1,
+      "id": "mw67lnsx0i2jgh",
+      "invoiceNo": "2626",
+      "companyId": "mtsj0tz0zz55yp",
+      "date": "2026-11-04"
+    },
+    {
+      "amount": 6799.32,
+      "companyId": "mtsjd9m6o6zfjz",
+      "invoiceNo": "0928",
+      "id": "mw67lzuecqakzv",
+      "date": "2026-11-04"
+    },
+    {
+      "invoiceNo": "0927",
+      "companyId": "mtsjd9m6o6zfjz",
+      "date": "2026-11-04",
+      "amount": 71333.78,
+      "id": "mw67m8we07jnid"
+    },
+    {
+      "invoiceNo": "0458",
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mw67mupkukkaf7",
+      "date": "2026-11-03",
+      "amount": 179123.15
+    },
+    {
+      "amount": 94740.24,
+      "id": "mw67nmh06ypyer",
+      "companyId": "mtsjers6r52enz",
+      "invoiceNo": "0253",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "mw67o4xcd6e2qv",
+      "date": "2026-11-06",
+      "amount": 4598.69,
+      "companyId": "mtsjej5tkyd644",
+      "invoiceNo": "0477"
+    },
+    {
+      "amount": 48847.96,
+      "invoiceNo": "1517",
+      "date": "2026-11-05",
+      "companyId": "mtsjcxa6ywfpy5",
+      "id": "mw67ow1gyg46im"
+    },
+    {
+      "amount": 41194.78,
+      "id": "mw67pa50b65qz4",
+      "invoiceNo": "0558",
+      "date": "2026-11-06",
+      "companyId": "mtsje67ht3asud"
+    },
+    {
+      "companyId": "mtsjdtemy8tsox",
+      "id": "mw67pne8f1tsho",
+      "amount": 70853.48,
+      "invoiceNo": "0011",
+      "date": "2026-11-03"
+    },
+    {
+      "date": "2026-11-05",
+      "invoiceNo": "2525",
+      "id": "mw67q5iphm95a9",
+      "amount": 43733.98,
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "date": "2026-11-05",
+      "id": "mw67qvz16iatig",
+      "invoiceNo": "2527",
+      "amount": 37348.5,
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "date": "2026-11-05",
+      "invoiceNo": "2526",
+      "amount": 39990.42,
+      "id": "mw67r8vguneel6",
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 30761.97,
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mw67rmn33ae8k4",
+      "invoiceNo": "2529"
+    },
+    {
+      "invoiceNo": "47041",
+      "id": "mwhlltmcngm38w",
+      "companyId": "mtsjdi851veqkd",
+      "amount": 9996.07,
+      "date": "2026-11-10"
+    },
+    {
+      "date": "2026-11-10",
+      "invoiceNo": "29460",
+      "id": "mwhlmcjyu8uy0z",
+      "amount": 30359.99,
+      "companyId": "mtsjemaq5iwvj5"
+    },
+    {
+      "companyId": "mtsje0qelzacie",
+      "date": "2026-11-09",
+      "id": "mwhlnn7qc0vdcs",
+      "invoiceNo": "0393",
+      "amount": 90088
+    },
+    {
+      "amount": 74019.83,
+      "date": "2026-11-10",
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mwhlo15h82lwym",
+      "invoiceNo": "1640"
+    },
+    {
+      "id": "mwhlohhgr1j0cp",
+      "date": "2026-11-10",
+      "invoiceNo": "0500",
+      "amount": 73783.6,
+      "companyId": "mtsjexcu86h5yw"
+    },
+    {
+      "amount": 28537.5,
+      "id": "mwhloqwkezti51",
+      "companyId": "mtsjexcu86h5yw",
+      "invoiceNo": "0501",
+      "date": "2026-11-10"
+    },
+    {
+      "date": "2026-11-10",
+      "id": "mwhlozmdwub41h",
+      "companyId": "mtsjexcu86h5yw",
+      "amount": 43131.18,
+      "invoiceNo": "0499"
+    },
+    {
+      "invoiceNo": "0502",
+      "amount": 41235,
+      "id": "mwhlp76lstix8m",
+      "date": "2026-11-10",
+      "companyId": "mtsjexcu86h5yw"
+    },
+    {
+      "companyId": "mtsjd9m6o6zfjz",
+      "amount": 68356.62,
+      "id": "mwhlprfhnmjqic",
+      "invoiceNo": "0959",
+      "date": "2026-11-10"
+    },
+    {
+      "companyId": "mtsjdtemy8tsox",
+      "invoiceNo": "0121",
+      "date": "2026-11-11",
+      "amount": 49308.4,
+      "id": "mwhlqgd7ywzr7h"
+    },
+    {
+      "companyId": "mtsj0tz0zz55yp",
+      "id": "mwhlr0kr0bdsyl",
+      "invoiceNo": "14897,50",
+      "amount": 14897.5,
+      "date": "2026-11-11"
+    },
+    {
+      "invoiceNo": "0570",
+      "companyId": "mtsje67ht3asud",
+      "date": "2026-11-12",
+      "amount": 90860.03,
+      "id": "mwhlrccswze2au"
+    },
+    {
+      "date": "2026-11-13",
+      "invoiceNo": "0489",
+      "amount": 17412.09,
+      "id": "mwhlrvwcqqtaw6",
+      "companyId": "mtsjej5tkyd644"
+    },
+    {
+      "amount": 57129.3,
+      "id": "mwhls9rvs4yk51",
+      "companyId": "mtsje0qelzacie",
+      "invoiceNo": "0403",
+      "date": "2026-11-13"
+    },
+    {
+      "date": "2026-11-16",
+      "amount": 21985.68,
+      "id": "mwlsnexc2t0pei",
+      "invoiceNo": "000123",
+      "companyId": "mtsjdtemy8tsox"
+    },
+    {
+      "amount": 4518.35,
+      "id": "mwlso8eaxu3406",
+      "date": "2026-11-17",
+      "companyId": "mtsjdi851veqkd",
+      "invoiceNo": "48206"
+    },
+    {
+      "invoiceNo": "0573",
+      "companyId": "mtsje67ht3asud",
+      "amount": 21853.88,
+      "date": "2026-11-17",
+      "id": "mwlsotfmpoiksk"
+    },
+    {
+      "invoiceNo": "1672",
+      "id": "mwlsp4o9xx59uq",
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-11-17",
+      "amount": 94521.57
+    },
+    {
+      "companyId": "mtsjd5k5ojzjpm",
+      "invoiceNo": "1674",
+      "id": "mwlsqnsa0vir1r",
+      "amount": 5691.35,
+      "date": "2026-11-17"
+    },
+    {
+      "date": "2026-11-11",
+      "invoiceNo": "2672",
+      "id": "mwroppop4ondkw",
+      "companyId": "mtsj0tz0zz55yp",
+      "docNo": "51",
+      "amount": 14897.5,
+      "batch": "mwroppopma401q"
+    },
+    {
+      "invoiceNo": "0982",
+      "docNo": "68",
+      "batch": "mwroppopma401q",
+      "amount": 15479.66,
+      "companyId": "mtsjd9m6o6zfjz",
+      "date": "2026-11-17",
+      "id": "mwroppoqwor7o8"
+    },
+    {
+      "docNo": "69",
+      "batch": "mwroppopma401q",
+      "date": "2026-11-17",
+      "id": "mwroppoq2v62p6",
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "0485",
+      "amount": 42396.1
+    },
+    {
+      "amount": 75216.75,
+      "companyId": "mtsjcrqgrglzkl",
+      "invoiceNo": "0484",
+      "date": "2026-11-17",
+      "id": "mwroppoq9n79em",
+      "docNo": "70",
+      "batch": "mwroppopma401q"
+    },
+    {
+      "amount": 24553.1,
+      "id": "mwroppoqr5f89t",
+      "batch": "mwroppopma401q",
+      "companyId": "mtsj0tz0zz55yp",
+      "date": "2026-11-18",
+      "invoiceNo": "2717",
+      "docNo": "72"
+    },
+    {
+      "amount": 7376.83,
+      "id": "mwroppoq2gbzoo",
+      "date": "2026-11-20",
+      "batch": "mwroppopma401q",
+      "companyId": "mtsjej5tkyd644",
+      "invoiceNo": "0501",
+      "docNo": "77"
+    },
+    {
+      "id": "mwroppoqjnpp82",
+      "date": "2026-11-19",
+      "docNo": "79",
+      "companyId": "mtsjcm35l5epwz",
+      "amount": 129595.06,
+      "invoiceNo": "2646",
+      "batch": "mwroppopma401q"
+    },
+    {
+      "date": "2026-11-19",
+      "invoiceNo": "2647",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mwroppoqlvpf2s",
+      "docNo": "80",
+      "amount": 86520.6,
+      "batch": "mwroppopma401q"
+    }
+  ],
+  "bonuses": [
+    {
+      "unitPrice": 325,
+      "qty": 20,
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mtslffb80o6ubm",
+      "barcode": "5006508",
+      "period": "2026-08",
+      "name": "650 GR OLG.BEYAZ PEYNİR",
+      "date": "2026-08-31"
+    },
+    {
+      "name": "Kınık Bursa Gazozu",
+      "date": "2026-08-31",
+      "id": "mtsn9lpe7ofrm3",
+      "unitPrice": 13,
+      "qty": 1425,
+      "companyId": "mtsjcxa6ywfpy5",
+      "barcode": "1165",
+      "period": "2026-08"
+    },
+    {
+      "period": "2026-08",
+      "qty": 120,
+      "companyId": "mtsjcgydaeli8p",
+      "name": "sarıkız su 5lt",
+      "date": "2026-08-31",
+      "unitPrice": 33.5,
+      "barcode": "21938",
+      "id": "mtsnb47ygm1i2z"
+    },
+    {
+      "companyId": "mtsjd9m6o6zfjz",
+      "date": "2026-08-31",
+      "name": "dilimli tost peyniri 350gr",
+      "id": "mtsnbuo1fthlym",
+      "barcode": "125766",
+      "unitPrice": 164.38,
+      "qty": 1,
+      "period": "2026-08"
+    },
+    {
+      "qty": 25,
+      "companyId": "mtsjd9m6o6zfjz",
+      "name": "600 gr kaşar",
+      "date": "2026-08-31",
+      "id": "mtsncgf1bd1p59",
+      "unitPrice": 236.09,
+      "barcode": "122369",
+      "period": "2026-08"
+    },
+    {
+      "period": "2026-07",
+      "qty": 3,
+      "id": "mtsnd7jqidwm6h",
+      "unitPrice": 372.32,
+      "companyId": "mtsjcm35l5epwz",
+      "name": "marmara birlik sızma zeytinyağı 1 lt",
+      "date": "2026-08-31",
+      "barcode": "426688"
+    },
+    {
+      "name": "marmarabirlik sızma 2 lt zeytinyağı",
+      "date": "2026-08-31",
+      "unitPrice": 733.18,
+      "id": "mtsne03s1isi6e",
+      "barcode": "142886",
+      "period": "2026-07",
+      "qty": 3,
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "qty": 4,
+      "id": "mtsnenc97eyvff",
+      "companyId": "mtsjcm35l5epwz",
+      "barcode": "42916",
+      "unitPrice": 1835.55,
+      "period": "2026-07",
+      "date": "2026-08-31",
+      "name": "marmarabirlik sızma zeytinyağı 5lt"
+    },
+    {
+      "barcode": "100409",
+      "date": "2026-08-31",
+      "name": "doğuş black label 48li demlik poşet",
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mtsnfdywcnpfvn",
+      "period": "2026-07",
+      "qty": 1,
+      "unitPrice": 95.61
+    },
+    {
+      "qty": 30,
+      "companyId": "mtsjexcu86h5yw",
+      "name": "bambu boxer",
+      "date": "2026-08-31",
+      "barcode": "4206167",
+      "period": "2026-08",
+      "id": "mtsng1s7hsspiu",
+      "unitPrice": 123.26
+    },
+    {
+      "unitPrice": 123.26,
+      "qty": 30,
+      "barcode": "4216883",
+      "companyId": "mtsjexcu86h5yw",
+      "id": "mtsngmxebii2m4",
+      "period": "2026-08",
+      "date": "2026-08-31",
+      "name": "bambu boxer nefes alan"
+    },
+    {
+      "barcode": "1005001",
+      "qty": 12,
+      "id": "mtsnhur62zjng2",
+      "date": "2026-08-31",
+      "name": "500 gr t.y.salamura tulum peynir",
+      "companyId": "mtsjd5k5ojzjpm",
+      "period": "2026-08",
+      "unitPrice": 250
+    },
+    {
+      "unitPrice": 221.57,
+      "qty": 6,
+      "name": "yumoş hasas giysi sıvı deterjan",
+      "date": "2026-08-31",
+      "companyId": "mtsjcrqgrglzkl",
+      "barcode": "959196",
+      "period": "2026-08",
+      "id": "mtsnj1dadz8s24"
+    },
+    {
+      "unitPrice": 221.57,
+      "id": "mtsnjxvhl4t8v6",
+      "barcode": "959189",
+      "date": "2026-08-31",
+      "name": "yumoş renkli sıvı deterjan",
+      "period": "2026-08",
+      "qty": 6,
+      "companyId": "mtsjcrqgrglzkl"
+    },
+    {
+      "period": "2026-08",
+      "unitPrice": 221.57,
+      "companyId": "mtsjcrqgrglzkl",
+      "barcode": "959202",
+      "date": "2026-08-31",
+      "name": "yumoş siyah sıvı deterjan",
+      "id": "mtsnkmvkyq50km",
+      "qty": 6
+    },
+    {
+      "qty": 6,
+      "date": "2026-08-31",
+      "name": "yumoş tüm renkler sıvı deterjan",
+      "id": "mtsnlt02p9t54c",
+      "companyId": "mtsjcrqgrglzkl",
+      "period": "2026-08",
+      "unitPrice": 221.57,
+      "barcode": "92729"
+    },
+    {
+      "date": "2026-08-31",
+      "name": "yumoş lilyum yumuşatıcı",
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mtsnmcmlut2ghm",
+      "barcode": "712111",
+      "qty": 20,
+      "period": "2026-08",
+      "unitPrice": 196.78
+    },
+    {
+      "name": "yumoş lotus yumuşatıcı",
+      "date": "2026-08-31",
+      "period": "2026-08",
+      "unitPrice": 196.78,
+      "id": "mtsnmzrp1w1rxh",
+      "companyId": "mtsjcrqgrglzkl",
+      "barcode": "95454",
+      "qty": 9
+    },
+    {
+      "unitPrice": 265.15,
+      "barcode": "770647",
+      "period": "2026-08",
+      "name": "ilavesiz fındık ezmesi 300gr",
+      "date": "2026-08-31",
+      "id": "mtsnnkhnm4fn4y",
+      "companyId": "mtsje0qelzacie",
+      "qty": 8
+    },
+    {
+      "unitPrice": 1489.75,
+      "period": "2026-08",
+      "qty": 4,
+      "date": "2026-08-31",
+      "name": "selme naturel sızma zeytinyağı teneke 5lt",
+      "companyId": "mtsje0qelzacie",
+      "id": "mtsno8ubv8m22y",
+      "barcode": "133129"
+    },
+    {
+      "companyId": "mtsjecqeiedy1o",
+      "qty": 24,
+      "name": "mentos portakal",
+      "date": "2026-08-31",
+      "period": "2026-08",
+      "barcode": "48173",
+      "id": "mtsnoxsb373ppm",
+      "unitPrice": 73.69
+    },
+    {
+      "id": "mtsnplpf8pp9u3",
+      "companyId": "mtsjd5k5ojzjpm",
+      "qty": 30,
+      "barcode": "21022",
+      "unitPrice": 52.75,
+      "date": "2026-08-31",
+      "name": "200 gr tatlan kakaolu helva",
+      "period": "2026-08"
+    },
+    {
+      "barcode": "631315",
+      "qty": 15,
+      "unitPrice": 207.74,
+      "date": "2026-08-31",
+      "name": "lipton early grey 100lü demlik",
+      "period": "2026-08",
+      "id": "mtsnqe3occlcwg",
+      "companyId": "mtsjcrqgrglzkl"
+    },
+    {
+      "period": "2026-08",
+      "qty": 6,
+      "date": "2026-08-31",
+      "unitPrice": 242.97,
+      "name": "lipton extra dem 100lü demlik",
+      "id": "mtsnr5knl9ggrb",
+      "barcode": "631339",
+      "companyId": "mtsjcrqgrglzkl"
+    },
+    {
+      "companyId": "mtsjcrqgrglzkl",
+      "period": "2026-08",
+      "barcode": "631346",
+      "name": "lipton extra dem 48li demlik",
+      "date": "2026-08-31",
+      "id": "mtsnsa7b1h7aej",
+      "unitPrice": 122.48,
+      "qty": 6
+    },
+    {
+      "barcode": "631360",
+      "unitPrice": 207.73,
+      "period": "2026-08",
+      "qty": 7,
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mtsnt1fa1islxj",
+      "name": "lipton yellow label 100lü demlik",
+      "date": "2026-08-31"
+    },
+    {
+      "id": "mtsntzj8xzoto1",
+      "period": "2026-08",
+      "unitPrice": 176.18,
+      "barcode": "3507",
+      "qty": 12,
+      "name": "350 gr t.y. olg. beyaz peynir",
+      "date": "2026-08-31",
+      "companyId": "mtsjd5k5ojzjpm"
+    },
+    {
+      "barcode": "444247",
+      "companyId": "mtsjemaq5iwvj5",
+      "name": "uludağ premium kaynak suyu 1lt",
+      "date": "2026-08-31",
+      "qty": 138,
+      "unitPrice": 16.13,
+      "period": "2026-08",
+      "id": "mtsnuqwc2qzq6n"
+    },
+    {
+      "companyId": "mtsj0tz0zz55yp",
+      "unitPrice": 65.65,
+      "name": "500 gr çiğköfte",
+      "date": "2026-08-31",
+      "period": "2026-08",
+      "qty": 7,
+      "id": "mtsnv9bzgitih8",
+      "barcode": "37014"
+    },
+    {
+      "name": "çiğköfte dürüm",
+      "unitPrice": 30.3,
+      "date": "2026-08-31",
+      "period": "2026-08",
+      "id": "mtsnvpsqa50kvr",
+      "qty": 240,
+      "companyId": "mtsj0tz0zz55yp",
+      "barcode": "37069"
+    },
+    {
+      "id": "mtsnw7k7r2wj4y",
+      "unitPrice": 45.45,
+      "name": "kaplan 10lu lavaş",
+      "date": "2026-08-31",
+      "qty": 40,
+      "companyId": "mtsj0tz0zz55yp",
+      "period": "2026-08",
+      "barcode": "37083"
+    },
+    {
+      "qty": 32,
+      "id": "mtsnwp8lu81y23",
+      "companyId": "mtsjfbhteu17xs",
+      "period": "2026-08",
+      "barcode": "-",
+      "date": "2026-08-31",
+      "unitPrice": 223.96,
+      "name": "vint kırmızı"
+    },
+    {
+      "barcode": "1005001",
+      "qty": 20,
+      "companyId": "mtsjd5k5ojzjpm",
+      "id": "mtsnxa47w6ihmp",
+      "period": "2026-09",
+      "unitPrice": 247.45,
+      "date": "2026-09-01",
+      "name": "500 gr salamura tulum peyniri"
+    },
+    {
+      "id": "mtsnxr2uwdd2pu",
+      "name": "meteor enerji 250ml",
+      "date": "2026-09-01",
+      "period": "2026-09",
+      "companyId": "mtsjcgydaeli8p",
+      "unitPrice": 12.15,
+      "qty": 504,
+      "barcode": "658926"
+    },
+    {
+      "unitPrice": 12.37,
+      "id": "mtsnyakszuzdyw",
+      "date": "2026-09-01",
+      "name": "zirve enerji çilek kivi 250ml",
+      "period": "2026-09",
+      "barcode": "322021",
+      "qty": 240,
+      "companyId": "mtsjcgydaeli8p"
+    },
+    {
+      "date": "2026-09-01",
+      "name": "zirve extron enerji 250ml",
+      "id": "mtsnz7vvqbpveu",
+      "unitPrice": 12.38,
+      "qty": 264,
+      "barcode": "322007",
+      "period": "2026-09",
+      "companyId": "mtsjcgydaeli8p"
+    },
+    {
+      "barcode": "13694",
+      "name": "yumoş amber yumuşatıcı",
+      "date": "2026-09-01",
+      "unitPrice": 196.78,
+      "id": "mtso08gwr45g2y",
+      "companyId": "mtsjcrqgrglzkl",
+      "qty": 18,
+      "period": "2026-09"
+    },
+    {
+      "date": "2026-09-01",
+      "name": "yumoş sakura",
+      "unitPrice": 196.78,
+      "period": "2026-09",
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mtso2evfzqndhp",
+      "barcode": "64931",
+      "qty": 18
+    },
+    {
+      "barcode": "712135",
+      "date": "2026-09-01",
+      "name": "yumoş orkide yumuşatıcı",
+      "companyId": "mtsjcrqgrglzkl",
+      "period": "2026-09",
+      "id": "mtso2w636s06io",
+      "unitPrice": 196.78,
+      "qty": 12
+    },
+    {
+      "barcode": "115441",
+      "name": "parex temizlik seti",
+      "date": "2026-09-01",
+      "unitPrice": 724.12,
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mtso3bwyebeddp",
+      "qty": 16,
+      "period": "2026-08"
+    },
+    {
+      "qty": 1,
+      "id": "mtso3pe4gfrsxz",
+      "barcode": "102120",
+      "companyId": "mtsjcm35l5epwz",
+      "period": "2026-08",
+      "unitPrice": 64.84,
+      "name": "adaçayı",
+      "date": "2026-09-01"
+    },
+    {
+      "barcode": "111092",
+      "unitPrice": 360.73,
+      "companyId": "mtsjcm35l5epwz",
+      "period": "2026-08",
+      "name": "bergamot aromalı çay 1kg",
+      "date": "2026-09-01",
+      "id": "mtso5qrvyxz332",
+      "qty": 1
+    },
+    {
+      "unitPrice": 61,
+      "id": "mtso8aevslk1o3",
+      "period": "2026-09",
+      "barcode": "5449",
+      "name": "süt %3,5 tam yağlı",
+      "date": "2026-09-08",
+      "qty": 22,
+      "companyId": "mtsjdi851veqkd"
+    },
+    {
+      "period": "2026-09",
+      "unitPrice": 420,
+      "id": "mtsoav9pwspd8u",
+      "date": "2026-09-08",
+      "name": "500 gr manyas az tuzlu peynir",
+      "qty": 10,
+      "companyId": "mtsjd5k5ojzjpm",
+      "barcode": "5002"
+    },
+    {
+      "unitPrice": 104,
+      "qty": 31,
+      "period": "2026-09",
+      "barcode": "8697446410061",
+      "id": "mttwcme0b665yf",
+      "companyId": "mtsje0qelzacie",
+      "name": "BALIKLIOVA KURABİYESİ 290 GR",
+      "date": "2026-09-09"
+    },
+    {
+      "companyId": "mtsjd9m6o6zfjz",
+      "id": "mttyvv7qzsljcd",
+      "name": "600 GR KAŞAR",
+      "date": "2026-09-09",
+      "barcode": "122369",
+      "period": "2026-09",
+      "qty": 22,
+      "unitPrice": 236.09
+    },
+    {
+      "unitPrice": 93.93,
+      "period": "2026-09",
+      "barcode": "121843",
+      "name": "400 GR LABNE TEKSÜT",
+      "date": "2026-09-09",
+      "qty": 2,
+      "companyId": "mtsjd9m6o6zfjz",
+      "id": "mttyx26k5r8q6z"
+    },
+    {
+      "id": "mtvfg4ctyyf3gh",
+      "date": "2026-09-10",
+      "name": "YUMOŞ EXTRA KONS.YUMUŞATICI LİLYUM",
+      "period": "2026-09",
+      "unitPrice": 236.14,
+      "qty": 18,
+      "barcode": "712111",
+      "companyId": "mtsjcrqgrglzkl"
+    },
+    {
+      "unitPrice": 82.21,
+      "barcode": "117859",
+      "companyId": "mtsjcrqgrglzkl",
+      "name": "CİF ULTRA ANINDA ETKİ 750ML SPREY",
+      "date": "2026-09-10",
+      "period": "2026-09",
+      "id": "mtvfhybprb30b5",
+      "qty": 13
+    },
+    {
+      "date": "2026-09-11",
+      "name": "kavaklıdere angora rose",
+      "unitPrice": 448.92,
+      "id": "mtwqqsq9134c5r",
+      "barcode": "89407",
+      "period": "2026-09",
+      "companyId": "mtsjfbhteu17xs",
+      "qty": 3
+    },
+    {
+      "companyId": "mtsjfbhteu17xs",
+      "date": "2026-09-11",
+      "name": "kavaklıdere angora beyaz",
+      "barcode": "155405",
+      "id": "mtwqr7qoivbuik",
+      "period": "2026-09",
+      "unitPrice": 448.99,
+      "qty": 3
+    },
+    {
+      "name": "kavaklıdere ancyra merlot",
+      "date": "2026-09-11",
+      "id": "mtwqrrgrmivipb",
+      "companyId": "mtsjfbhteu17xs",
+      "qty": 1,
+      "period": "2026-09",
+      "unitPrice": 556,
+      "barcode": "07408"
+    },
+    {
+      "name": "kavaklıdere angora kırmızı",
+      "date": "2026-09-11",
+      "companyId": "mtsjfbhteu17xs",
+      "period": "2026-09",
+      "id": "mtwqs7sp8ufk9a",
+      "unitPrice": 448.92,
+      "qty": 4,
+      "barcode": "301406"
+    },
+    {
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mu7yyn6tlyul66",
+      "qty": 1,
+      "barcode": "69826",
+      "unitPrice": 99.66,
+      "period": "2026-09",
+      "date": "2026-09-18",
+      "name": "CİF KREM AMONYAK 750 ML"
+    },
+    {
+      "qty": 30,
+      "barcode": "123928",
+      "id": "mu7zeohp1f1bde",
+      "unitPrice": 220.78,
+      "period": "2026-09",
+      "companyId": "mtsjcrqgrglzkl",
+      "name": "DOMESTOS ÇAMAŞIR SUYU 3240 ML ÇAM FERAHLIĞI",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "mu7zjwik3qpkky",
+      "unitPrice": 272.2,
+      "qty": 6,
+      "name": "YARIMADA SİYAH ZEYTİN 1 KG",
+      "date": "2026-09-19",
+      "companyId": "mtsjd5k5ojzjpm",
+      "barcode": "600175",
+      "period": "2026-09"
+    },
+    {
+      "unitPrice": 13.01,
+      "companyId": "mtsjcxa6ywfpy5",
+      "date": "2026-09-21",
+      "name": "KINIK BURSA GAZOZU",
+      "barcode": "1165",
+      "period": "2026-09",
+      "id": "mubcgbbm4wwdd7",
+      "qty": 283
+    },
+    {
+      "name": "650 GR TATLAN ÜZÜM PEKMEZİ",
+      "date": "2026-09-23",
+      "companyId": "mtsjd5k5ojzjpm",
+      "period": "2026-09",
+      "unitPrice": 150,
+      "barcode": "040023",
+      "id": "mudxa83aa16ted",
+      "qty": 12
+    },
+    {
+      "companyId": "mtsjd5k5ojzjpm",
+      "qty": 12,
+      "id": "mudxaqmkwod2e7",
+      "period": "2026-09",
+      "unitPrice": 95,
+      "barcode": "4076015",
+      "name": "380 GR TATLAN İNCİR REÇELİ",
+      "date": "2026-09-23"
+    },
+    {
+      "companyId": "mtsjd5k5ojzjpm",
+      "barcode": "600175",
+      "qty": 12,
+      "name": "1 KG YARIMDADA SİYAH ZEYTİN",
+      "date": "2026-09-23",
+      "id": "mudxb56cuxsinn",
+      "unitPrice": 275,
+      "period": "2026-09"
+    },
+    {
+      "qty": 24,
+      "companyId": "mtsjcgydaeli8p",
+      "period": "2026-09",
+      "id": "mufcrdt0abbmd6",
+      "unitPrice": 125,
+      "name": "chita women deo",
+      "date": "2026-09-24",
+      "barcode": "420246"
+    },
+    {
+      "companyId": "mtsjcgydaeli8p",
+      "period": "2026-09",
+      "id": "mufcs4sszekqpp",
+      "name": "nescafe forte 500 g",
+      "date": "2026-09-24",
+      "qty": 8,
+      "barcode": "576458",
+      "unitPrice": 382.32
+    },
+    {
+      "period": "2026-09",
+      "companyId": "mtsjcgydaeli8p",
+      "qty": 1200,
+      "barcode": "680506",
+      "unitPrice": 1.19,
+      "id": "mufct1m7unk3jw",
+      "date": "2026-09-24",
+      "name": "hışır poşet"
+    },
+    {
+      "unitPrice": 236.09,
+      "period": "2026-09",
+      "date": "2026-10-01",
+      "name": "600 GR KAŞAR",
+      "qty": 28,
+      "companyId": "mtsjd9m6o6zfjz",
+      "barcode": "22369",
+      "id": "muplo92hihjdkp"
+    },
+    {
+      "qty": 1,
+      "companyId": "mtsjd9m6o6zfjz",
+      "barcode": "24288",
+      "id": "muplrlpjw66f3p",
+      "period": "2026-09",
+      "unitPrice": 103.32,
+      "date": "2026-10-01",
+      "name": "400 GR SÜZME PEYNİR"
+    },
+    {
+      "name": "500 GR  TAM YAĞLI BEYAZ PEYNİR",
+      "date": "2026-10-01",
+      "barcode": "25131",
+      "id": "mupltfbh6poqym",
+      "companyId": "mtsjd9m6o6zfjz",
+      "period": "2026-09",
+      "qty": 1,
+      "unitPrice": 122.77
+    },
+    {
+      "name": "M.BİRLİK SIZMA 5 LT",
+      "companyId": "mtsjcm35l5epwz",
+      "date": "2026-10-02",
+      "period": "2026-09",
+      "unitPrice": 1835.55,
+      "id": "mur03c3y07nsr6",
+      "barcode": "42916",
+      "qty": 4
+    },
+    {
+      "barcode": "3142886",
+      "unitPrice": 733.18,
+      "id": "mur049sdtb6gey",
+      "period": "2026-09",
+      "qty": 4,
+      "name": "M.BİRLİK SIZMA 2 LT",
+      "date": "2026-10-02",
+      "companyId": "mtsjcm35l5epwz"
+    },
+    {
+      "period": "2026-09",
+      "companyId": "mtsjcm35l5epwz",
+      "barcode": "288000",
+      "id": "mur04zycxlsr17",
+      "name": "YAYLA GÖNEN PİRİNÇ 2 KG",
+      "date": "2026-10-02",
+      "unitPrice": 218.91,
+      "qty": 2
+    },
+    {
+      "id": "mur05tvxuhgy7t",
+      "barcode": "11011",
+      "companyId": "mtsjcm35l5epwz",
+      "date": "2026-10-02",
+      "qty": 1,
+      "name": "YAYLA GÖNEN BALDO PİRİNÇ 1 KG",
+      "period": "2026-09",
+      "unitPrice": 109.4
+    },
+    {
+      "barcode": "115048",
+      "companyId": "mtsjdtemy8tsox",
+      "unitPrice": 116,
+      "id": "muwpz0ahl1osdf",
+      "name": "TORPİDO PARLATICI",
+      "date": "2026-10-06",
+      "period": "2026-09",
+      "qty": 12
+    },
+    {
+      "id": "muwpzo22trgnjm",
+      "companyId": "mtsjdtemy8tsox",
+      "period": "2026-09",
+      "date": "2026-10-06",
+      "name": "JANT TEMİZLEYİCİ",
+      "qty": 35,
+      "barcode": "115031",
+      "unitPrice": 87
+    },
+    {
+      "period": "2026-09",
+      "unitPrice": 87,
+      "barcode": "115055",
+      "qty": 35,
+      "companyId": "mtsjdtemy8tsox",
+      "id": "muwq07o917oy04",
+      "name": "MOTOR BLOK TEMİZLEYİCİ",
+      "date": "2026-10-06"
+    },
+    {
+      "companyId": "mtsjdtemy8tsox",
+      "id": "muwq1tga69afbm",
+      "period": "2026-09",
+      "date": "2026-10-06",
+      "name": "LASTİK TAMİR KİTİ",
+      "qty": 8,
+      "barcode": "356138",
+      "unitPrice": 130
+    },
+    {
+      "companyId": "mtsjcrqgrglzkl",
+      "period": "2026-10",
+      "qty": 50,
+      "id": "muwq88skt2v194",
+      "name": "OMO EXPRESS BEYAZ",
+      "date": "2026-10-06",
+      "unitPrice": 243.79,
+      "barcode": "105757"
+    },
+    {
+      "barcode": "32546",
+      "qty": 12,
+      "period": "2026-09",
+      "unitPrice": 518.74,
+      "name": "JACOBS MONARCH 500 GR",
+      "date": "2026-10-06",
+      "id": "muwqa5jurgzv8e",
+      "companyId": "mtsjdtemy8tsox"
+    },
+    {
+      "id": "muwqbpftfhz4ti",
+      "qty": 60,
+      "name": "AUTOTAY KOKU ÇEŞİT",
+      "date": "2026-10-06",
+      "barcode": "115611",
+      "period": "2026-09",
+      "companyId": "mtsjdtemy8tsox",
+      "unitPrice": 76.8
+    },
+    {
+      "barcode": "2831407",
+      "qty": 1.044,
+      "unitPrice": 1335.79,
+      "id": "muwwsny85piobg",
+      "companyId": "mtsjers6r52enz",
+      "name": "SUCUK CUMHURİYET KG",
+      "unit": "kg",
+      "period": "2026-09",
+      "date": "2026-10-06"
+    },
+    {
+      "companyId": "mtsjers6r52enz",
+      "qty": 11.434,
+      "unitPrice": 1335.79,
+      "unit": "kg",
+      "period": "2026-09",
+      "id": "muwwteqnrz1sdg",
+      "date": "2026-10-06",
+      "barcode": "2820839",
+      "name": "cumhuriyet kangal sucuk kg"
+    },
+    {
+      "date": "2026-10-06",
+      "qty": 67,
+      "unit": "adet",
+      "companyId": "mtsje67ht3asud",
+      "id": "muxwyxurygb1v3",
+      "period": "2026-09",
+      "barcode": "70066",
+      "name": "TORTİLLA LAVAŞ",
+      "unitPrice": 82.82
+    },
+    {
+      "qty": 318,
+      "id": "muxxqb9sagtmn9",
+      "unit": "adet",
+      "date": "2026-10-06",
+      "unitPrice": 13.01,
+      "period": "2026-09",
+      "barcode": "5001165",
+      "companyId": "mtsjcxa6ywfpy5",
+      "name": "BURSA KINIK GAZOZ"
+    },
+    {
+      "unitPrice": 34.56,
+      "companyId": "mtsjcgydaeli8p",
+      "name": "SARIKIZ SU 5 LT",
+      "qty": 334,
+      "period": "2026-10",
+      "barcode": "21938",
+      "id": "mv6mw9abps9eu5",
+      "date": "2026-10-13",
+      "unit": "adet"
+    },
+    {
+      "qty": 4,
+      "date": "2026-10-09",
+      "period": "2026-09",
+      "unit": "adet",
+      "id": "mv7qi3soqz3aya",
+      "companyId": "mtsjexcu86h5yw",
+      "name": "KOMUTAN PARFÜM",
+      "barcode": "-----",
+      "unitPrice": 600
+    },
+    {
+      "unitPrice": 16.13,
+      "name": "uludağ premium kaynak suyu 1lt",
+      "id": "mvaqt5d6fb6b3y",
+      "companyId": "mtsjemaq5iwvj5",
+      "barcode": "444247",
+      "unit": "adet",
+      "qty": 200,
+      "date": "2026-10-16",
+      "period": "2026-09"
+    },
+    {
+      "companyId": "mtsjemaq5iwvj5",
+      "period": "2026-08",
+      "qty": 268,
+      "date": "2026-10-16",
+      "barcode": "444247",
+      "unit": "adet",
+      "unitPrice": 16.13,
+      "id": "mvaqu3y37plxb4",
+      "name": "uludağ premium kaynak suyu 1lt"
+    },
+    {
+      "id": "mvqnkf7pfgnh17",
+      "companyId": "mtsjdtemy8tsox",
+      "name": "PROTEİN OCN ÇİLEK",
+      "unitPrice": 88.88,
+      "qty": 60,
+      "barcode": "000681",
+      "unit": "adet",
+      "date": "2026-10-27",
+      "period": "2026-10"
+    },
+    {
+      "name": "PROTEİN OCN OREA",
+      "period": "2026-10",
+      "unitPrice": 88.88,
+      "barcode": "000674",
+      "companyId": "mtsjdtemy8tsox",
+      "date": "2026-10-27",
+      "id": "mvqnlbrmllrdak",
+      "unit": "adet",
+      "qty": 60
+    },
+    {
+      "unit": "adet",
+      "id": "mw67ssryr82hmk",
+      "date": "2026-11-02",
+      "companyId": "mtsjcgydaeli8p",
+      "barcode": "21938",
+      "unitPrice": 34.56,
+      "qty": 240,
+      "name": "SARIKIZ SU 5 LT",
+      "period": "2026-11"
+    },
+    {
+      "unitPrice": 170.1,
+      "unit": "adet",
+      "date": "2026-11-02",
+      "barcode": "52191",
+      "companyId": "mtsjcgydaeli8p",
+      "id": "mw67uae497er7j",
+      "period": "2026-11",
+      "qty": 12,
+      "name": "SILADAN SİYAH ZEYTİN"
+    },
+    {
+      "name": "sütaş yarıım yağlı süt",
+      "companyId": "mtsjdi851veqkd",
+      "unitPrice": 44.46,
+      "barcode": "70053",
+      "date": "2026-11-10",
+      "unit": "adet",
+      "period": "2026-10",
+      "qty": 55,
+      "id": "mwajaopbjt4kwp"
+    },
+    {
+      "barcode": "2700010",
+      "name": "yarımada vakumlu sucuk",
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-11-10",
+      "unit": "kg",
+      "id": "mwaq6uwdn1q2h3",
+      "unitPrice": 1320,
+      "period": "2026-11",
+      "qty": 7
+    },
+    {
+      "date": "2026-11-10",
+      "companyId": "mtsjd5k5ojzjpm",
+      "unit": "adet",
+      "unitPrice": 272.2,
+      "name": "yarımada siyah zeytin",
+      "barcode": "600175",
+      "id": "mwaq7sy282ost8",
+      "qty": 30,
+      "period": "2026-10"
+    },
+    {
+      "unit": "adet",
+      "barcode": "4010026",
+      "companyId": "mtsjd5k5ojzjpm",
+      "date": "2026-11-10",
+      "id": "mwaq89twvu7dlu",
+      "unitPrice": 171.5,
+      "qty": 36,
+      "name": "500 gr tatlan tahin",
+      "period": "2026-10"
+    },
+    {
+      "companyId": "mtsjd9m6o6zfjz",
+      "barcode": "122369",
+      "name": "TEKSÜT 600 GR KAŞAR",
+      "unitPrice": 258.31,
+      "qty": 20,
+      "period": "2026-10",
+      "id": "mwbx1niz7djwgu",
+      "date": "2026-11-11",
+      "unit": "adet"
+    },
+    {
+      "unitPrice": 118.35,
+      "barcode": "8000094",
+      "qty": 2,
+      "companyId": "mtsjd9m6o6zfjz",
+      "unit": "adet",
+      "id": "mwbx2c37588071",
+      "date": "2026-11-11",
+      "period": "2026-10",
+      "name": "TEKSÜT HELLİM PEYNİR 250GR"
+    },
+    {
+      "barcode": "70928",
+      "qty": 3,
+      "id": "mwf1xx8dihxnmp",
+      "name": "KIBRIS GEVREĞİ",
+      "companyId": "mtsje0qelzacie",
+      "period": "2026-10",
+      "unit": "adet",
+      "date": "2026-11-13",
+      "unitPrice": 135
+    },
+    {
+      "qty": 12,
+      "id": "mwf1yjry817rp8",
+      "period": "2026-10",
+      "unit": "adet",
+      "date": "2026-11-13",
+      "barcode": "51191",
+      "companyId": "mtsje0qelzacie",
+      "unitPrice": 333.3,
+      "name": "SELME 1 LT ZEYTİNYAĞI"
+    },
+    {
+      "date": "2026-11-17",
+      "companyId": "mtsjd5k5ojzjpm",
+      "unit": "adet",
+      "unitPrice": 171.5,
+      "barcode": "4010026",
+      "period": "2026-11",
+      "name": "500 gr tatlan tahin",
+      "id": "mwklxkg7r8nxf5",
+      "qty": 16
+    },
+    {
+      "unit": "adet",
+      "companyId": "mtsjcrqgrglzkl",
+      "date": "2026-11-18",
+      "barcode": "123935",
+      "unitPrice": 223.9,
+      "id": "mwlwmuccgnjmcn",
+      "name": "DOMESTOS ÇAMAŞIR SUYU 3240 ML ÇAM FERAHLIĞI",
+      "qty": 30,
+      "period": "2026-10"
+    },
+    {
+      "barcode": "90268",
+      "date": "2026-11-18",
+      "unit": "adet",
+      "unitPrice": 341.31,
+      "name": "RİNSO 8 KG",
+      "companyId": "mtsjcrqgrglzkl",
+      "id": "mwlwobsfb3b1y4",
+      "qty": 23,
+      "period": "2026-11"
+    },
+    {
+      "period": "2026-11",
+      "qty": 38,
+      "name": "DOMESTOS ÇAMAŞIR SUYU 3240 ML ÇAM FERAHLIĞI",
+      "id": "mwlwrpcp4mdazn",
+      "companyId": "mtsjcrqgrglzkl",
+      "date": "2026-11-18",
+      "unitPrice": 223.9,
+      "barcode": "123935",
+      "unit": "adet"
+    },
+    {
+      "name": "PAPİLON ÇOK AMAÇLI TEMİZLEYİCİ",
+      "barcode": "002949",
+      "companyId": "mtsjcrqgrglzkl",
+      "unitPrice": 48.11,
+      "date": "2026-11-18",
+      "id": "mwlxgtgo8am1oe",
+      "unit": "adet",
+      "qty": 1,
+      "period": "2026-11"
+    },
+    {
+      "barcode": "142886",
+      "name": "M.BİRLİK SIZMA 2 LT",
+      "unitPrice": 733.18,
+      "companyId": "mtsjcm35l5epwz",
+      "id": "mwlxlnyp6z7lxq",
+      "unit": "adet",
+      "period": "2026-10",
+      "qty": 5,
+      "date": "2026-11-18"
+    },
+    {
+      "name": "M.BİRLİK SIZMA 5 LT",
+      "companyId": "mtsjcm35l5epwz",
+      "unitPrice": 1835.54,
+      "date": "2026-11-18",
+      "barcode": "142916",
+      "id": "mwlxmmn1o0d9em",
+      "unit": "adet",
+      "qty": 4,
+      "period": "2026-10"
+    }
+  ]
+}
