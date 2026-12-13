@@ -648,6 +648,7 @@ let ui = {
   reportMonth: currentMonthKey(),
   reportCompany: 'all',
   reportExclVat: false,
+  reportBonusBy: 'period',
   reportVatRate: 20,
   showInvoiceDetail: false,
   invoiceImport: null,
@@ -776,12 +777,13 @@ document.addEventListener('keydown', e=>{
   }
 });
 
-function exportJson(){
+function exportJson(label){
+  const tag = (typeof label==='string' && label) ? label + '-' : '';
   const blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'});
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = 'mal-fazlasi-veri-' + new Date().toISOString().slice(0,10) + '.json';
+  a.download = 'mal-fazlasi-veri-' + tag + new Date().toISOString().slice(0,10) + '.json';
   document.body.appendChild(a); a.click(); a.remove();
   URL.revokeObjectURL(url);
 }
@@ -820,21 +822,26 @@ function backupStatusMsg(msg){
   const el = document.getElementById('backupStatus');
   if(el) el.textContent = msg;
 }
+// Tarihli bulut yedeğini yazar; yedek belge adını döndürür, hata olursa fırlatır.
+async function writeCloudBackup(note){
+  const id = backupDocId(new Date());
+  const user = (typeof auth!=='undefined' && auth.currentUser) ? auth.currentUser.email : '';
+  await db.collection('yedekler').doc(id).set({
+    name: id,
+    createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+    createdAtStr: id,
+    by: user || '',
+    note: note || '',
+    payload: JSON.parse(JSON.stringify(data)),
+    counts: {companies: data.companies.length, invoices: data.invoices.length, bonuses: data.bonuses.length}
+  });
+  return id;
+}
 async function cloudBackup(){
   if(!cloudReady){ backupStatusMsg('Önce veritabanı bağlantısının kurulmasını bekleyin.'); return; }
-  const now = new Date();
-  const id = backupDocId(now);
-  backupStatusMsg('Yedekleniyor… (' + id + ')');
+  backupStatusMsg('Yedekleniyor…');
   try{
-    const user = (typeof auth!=='undefined' && auth.currentUser) ? auth.currentUser.email : '';
-    await db.collection('yedekler').doc(id).set({
-      name: id,
-      createdAt: firebase.firestore.FieldValue.serverTimestamp(),
-      createdAtStr: id,
-      by: user || '',
-      payload: JSON.parse(JSON.stringify(data)),
-      counts: {companies: data.companies.length, invoices: data.invoices.length, bonuses: data.bonuses.length}
-    });
+    const id = await writeCloudBackup('');
     backupStatusMsg('Yedeklendi: ' + id);
     showToast('Buluta yedeklendi');
     loadBackupList();
@@ -858,7 +865,7 @@ async function loadBackupList(){
       const v = doc.data()||{};
       const c = v.counts||{};
       const label = v.createdAtStr || doc.id;
-      const info = (c.companies||0) + ' firma · ' + (c.invoices||0) + ' fatura · ' + (c.bonuses||0) + ' MF';
+      const info = (c.companies||0) + ' firma · ' + (c.invoices||0) + ' fatura · ' + (c.bonuses||0) + ' MF' + (v.note ? ' · ' + v.note : '');
       return '<tr><td class="mono">' + escapeHtml(label) + '</td><td>' + escapeHtml(info) + '</td>' +
         '<td><div class="row-actions"><button class="icon-btn" data-restore-backup="' + escapeHtml(doc.id) + '">Geri yükle</button>' +
         '<button class="icon-btn danger" data-del-backup="' + escapeHtml(doc.id) + '">Sil</button></div></td></tr>';
@@ -891,6 +898,79 @@ async function deleteBackup(id){
     showToast('Yedek silindi');
     loadBackupList();
   }catch(err){ console.error('Yedek silme hatası', err); modalAlert('Silme başarısız', err.message||String(err)); }
+}
+
+// ---------- YENİ YIL: VERİLERİ SIFIRLA ----------
+const NEW_YEAR = 2027;
+let yearResetBusy = false;
+async function startNewYear(){
+  if(yearResetBusy) return;
+  const keepCb = document.querySelector('[data-year-keep-companies]');
+  const keepCompanies = keepCb ? keepCb.checked : true;
+  if(!cloudReady){
+    await modalAlert('Bağlantı yok', 'Veritabanı bağlantısı kurulmadan sıfırlama yapılamaz, çünkü önce buluta yedek alınması gerekiyor. Birkaç saniye bekleyip tekrar deneyin.');
+    return;
+  }
+  const nInv = data.invoices.length, nBon = data.bonuses.length, nCom = data.companies.length;
+  const early = new Date().getFullYear() < NEW_YEAR;
+  const ok = await openModal({
+    title: NEW_YEAR + ' için verileri sıfırla',
+    msg: 'Silinecek: ' + nInv + ' fatura ve ' + nBon + ' MF ürün kaydı' + (keepCompanies ? '.' : ' ile ' + nCom + ' firma.') +
+         (keepCompanies ? ' Firmalar (adları ve MF oranları) korunacak.' : '') +
+         ' İşlemden önce otomatik olarak buluta tarihli bir yedek alınır ve bir .json dosyası indirilir; yedek alınamazsa hiçbir şey silinmez.' +
+         (early ? ' Not: bugün henüz ' + NEW_YEAR + ' yılı başlamadı.' : ''),
+    okText: 'Devam', danger: true
+  });
+  if(!ok) return;
+  const word = await openModal({
+    title: 'Son onay',
+    msg: 'Bu işlem geri alınamaz (yalnızca yedekten geri yüklenebilir). Devam etmek için aşağıya SIFIRLA yazın.',
+    okText: 'Sıfırla', danger: true, showInput: true,
+    check: v => (String(v).trim().toLocaleUpperCase('tr').replace(/İ/g,'I') === 'SIFIRLA') ? '' : 'Devam etmek için SIFIRLA yazın.'
+  });
+  if(word===null) return;
+
+  yearResetBusy = true;
+  const btn = document.querySelector('[data-year-reset]');
+  if(btn){ btn.disabled = true; btn.textContent = 'Yedekleniyor…'; }
+  try{
+    // 1) Bilgisayara .json kopyası (en iyi çaba; engellenirse bulut yedeği yine de alınır)
+    try{ exportJson('yil-sonu-' + (NEW_YEAR-1)); }catch(e){ console.warn('JSON indirme atlandı', e); }
+    // 2) Zorunlu bulut yedeği: başarısız olursa sıfırlama yapılmaz
+    let backupId;
+    try{
+      backupId = await writeCloudBackup((NEW_YEAR-1) + ' yıl sonu (' + NEW_YEAR + ' sıfırlaması öncesi)');
+    }catch(err){
+      console.error('Yıl sonu yedeği alınamadı', err);
+      const noPerm = err && err.code === 'permission-denied';
+      await modalAlert('Yedek alınamadı, veriler silinmedi',
+        noPerm ? 'İzin hatası: Firestore Kuralları > yedekler koleksiyonuna giriş yapmış kullanıcılara yazma izni verin.' : (err.message||String(err)));
+      return;
+    }
+    // 3) Önce buluta yaz; başarılı olursa yerel veriyi değiştir
+    const fresh = Object.assign({}, data, {invoices: [], bonuses: [], companies: keepCompanies ? data.companies : []});
+    try{
+      await DOC_REF.set(fresh);
+    }catch(err){
+      console.error('Sıfırlama bulut yazma hatası', err);
+      await modalAlert('Sıfırlama yapılamadı', 'Veriler silinmedi. Yedek alındı: ' + backupId + '. Hata: ' + (err.message||String(err)));
+      return;
+    }
+    data = fresh;
+    try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); }catch(e){}
+    ui.reportUnchecked = {}; ui.invoiceSel = {}; ui.invoiceBatch = null; ui.invoiceImport = null;
+    ui.invoiceMonthFilter = 'all'; ui.invoiceCompanyFilter = 'all';
+    ui.bonusMonthFilter = 'all'; ui.bonusCompanyFilter = 'all';
+    ui.reportMonth = currentMonthKey(); ui.reportCompany = 'all';
+    ui.invoiceDraft = {companyId:'', docNo:'', invoiceNo:'', date:'', amount:''};
+    ui.bonusDraft = {companyId:'', period:'', date:'', barcode:'', name:'', qty:'', unit:'adet', unitPrice:''};
+    render();
+    await modalAlert(NEW_YEAR + ' başladı', 'Temiz veri girişi başlatıldı. ' + (NEW_YEAR-1) + ' verilerinin yedeği: ' + backupId + ' (bulut yedekleri listesinde duruyor, ayrıca .json dosyası indirildi).');
+  } finally {
+    yearResetBusy = false;
+    const b2 = document.querySelector('[data-year-reset]');
+    if(b2){ b2.disabled = false; b2.textContent = '🗓️ ' + NEW_YEAR + ' için verileri sıfırla'; }
+  }
 }
 
 function money(n){
@@ -926,6 +1006,11 @@ function availableMonths(list){
 function bonusPeriod(b){
   // Eski kayıtlarda "period" alanı olmayabilir; bu durumda teslim tarihinin ayına düş.
   return b.period || monthKey(b.date);
+}
+// Raporda MF ürünlerin hangi aya sayılacağı: 'period' = ait olduğu ay (varsayılan),
+// 'delivery' = teslim tarihinin ayı.
+function bonusReportMonth(b){
+  return ui.reportBonusBy==='delivery' ? monthKey(b.date) : bonusPeriod(b);
 }
 function availableBonusPeriods(){
   const set = new Set(data.bonuses.map(b=>bonusPeriod(b)).filter(Boolean));
@@ -1596,7 +1681,7 @@ function renderBonus(){
 
 // ---------- AYLIK RAPOR ----------
 function renderRapor(){
-  const months = Array.from(new Set([...availableMonths(data.invoices), ...availableBonusPeriods(), currentMonthKey()])).sort().reverse();
+  const months = Array.from(new Set([...availableMonths(data.invoices), ...data.bonuses.map(bonusReportMonth).filter(Boolean), currentMonthKey()])).sort().reverse();
   // Tüm zamanlar seçiliyken firma seçimi zorunlu: 'all' + 'all' kombinasyonuna izin verme
   if(ui.reportMonth==='all' && ui.reportCompany==='all' && data.companies.length){
     ui.reportCompany = data.companies[0].id;
@@ -1613,7 +1698,7 @@ function renderRapor(){
   invoices.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 
   let bonusesInPeriod = data.bonuses.slice();
-  if(ui.reportMonth!=='all') bonusesInPeriod = bonusesInPeriod.filter(b=>bonusPeriod(b)===ui.reportMonth);
+  if(ui.reportMonth!=='all') bonusesInPeriod = bonusesInPeriod.filter(b=>bonusReportMonth(b)===ui.reportMonth);
   if(ui.reportCompany!=='all') bonusesInPeriod = bonusesInPeriod.filter(b=>b.companyId===ui.reportCompany);
 
   // Firma seçiliyken (Tüm zamanlar) aylar işaretlenebilir; varsayılan hepsi işaretli.
@@ -1622,8 +1707,8 @@ function renderRapor(){
   const unchecked = ui.reportUnchecked || (ui.reportUnchecked = {});
   const isOn = mk => !selectable || !unchecked[mk];
   const invoicesSel = invoices.filter(i=>isOn(monthKey(i.date)));
-  const bonusesSel = bonusesInPeriod.filter(b=>isOn(bonusPeriod(b)));
-  const activeMonths = months.filter(m=>isOn(m) && (invoices.some(i=>monthKey(i.date)===m) || bonusesInPeriod.some(b=>bonusPeriod(b)===m)));
+  const bonusesSel = bonusesInPeriod.filter(b=>isOn(bonusReportMonth(b)));
+  const activeMonths = months.filter(m=>isOn(m) && (invoices.some(i=>monthKey(i.date)===m) || bonusesInPeriod.some(b=>bonusReportMonth(b)===m)));
   const allMonthsOn = months.every(m=>isOn(m));
   const periodLabelForPrint = (selectable && !allMonthsOn) ? (activeMonths.map(monthLabel).join(', ') || '—') : monthLabel(ui.reportMonth);
 
@@ -1682,7 +1767,7 @@ function renderRapor(){
       byMonth[mk].expected += expected;
     });
     bonusesInPeriod.forEach(b=>{
-      const mk = bonusPeriod(b);
+      const mk = bonusReportMonth(b);
       if(!byMonth[mk]) byMonth[mk] = {count:0, amount:0, expected:0, received:0};
       byMonth[mk].received += bonusTotal(b);
     });
@@ -1715,7 +1800,7 @@ function renderRapor(){
         <td class="num">${money(totMfark)}</td>
         <td>${badgeFor(totM.expected, totM.received)}</td>
       </tr>`;
-    summaryHint = 'Seçili firmanın ay ay kırılımıdır. Alınan tutar, o aya kayıtlı tüm MF Ürünler girişlerinin toplamıdır.' + (selectable ? ' Ayların yanındaki kutucuklarla yazdırılacak ayları seçin: işaretsiz aylar toplamlara ve çıktıya dahil edilmez.' : '');
+    summaryHint = 'Seçili firmanın ay ay kırılımıdır. ' + (ui.reportBonusBy==='delivery' ? 'Alınan tutar, o ay içinde teslim alınan tüm MF Ürünler girişlerinin toplamıdır.' : 'Alınan tutar, o aya kayıtlı tüm MF Ürünler girişlerinin toplamıdır.') + (selectable ? ' Ayların yanındaki kutucuklarla yazdırılacak ayları seçin: işaretsiz aylar toplamlara ve çıktıya dahil edilmez.' : '');
   } else {
     // Firma bazlı özet — beklenen faturalardan, alınan ise firma+aya bağlı MF kayıtlarından hesaplanır
     // Seçili ayda hareketi olmasa da tüm firmalar 0 olarak listelenir
@@ -1765,7 +1850,9 @@ function renderRapor(){
         <td class="num">${money(totCfark)}</td>
         <td>${badgeFor(totC.expected, totC.received)}</td>
       </tr>`;
-    summaryHint = 'Alınan tutar, o firmaya ait ve seçilen aya kayıtlı tüm MF Ürünler girişlerinin toplamıdır — belirli bir faturaya değil, firma + aya bağlıdır.';
+    summaryHint = (ui.reportBonusBy==='delivery'
+      ? 'Alınan tutar, o firmadan seçilen ay içinde teslim alınan tüm MF Ürünler girişlerinin toplamıdır — belirli bir faturaya değil, firma + teslim ayına bağlıdır.'
+      : 'Alınan tutar, o firmaya ait ve seçilen aya kayıtlı tüm MF Ürünler girişlerinin toplamıdır — belirli bir faturaya değil, firma + aya bağlıdır.');
   }
 
 
@@ -1791,6 +1878,13 @@ function renderRapor(){
         <select data-filter="reportCompany" ${ui.reportMonth==='all'?'required':''}>${companyFilterOptions(ui.reportCompany, reportAllowAllCompanies)}</select>
       </div>
       <div class="field">
+        <label>MF ayı</label>
+        <select data-filter="reportBonusBy">
+          <option value="period" ${ui.reportBonusBy!=='delivery'?'selected':''}>Ait olduğu aya göre</option>
+          <option value="delivery" ${ui.reportBonusBy==='delivery'?'selected':''}>Teslim ayına göre</option>
+        </select>
+      </div>
+      <div class="field">
         <label class="toggle-check" style="margin:0;color:#c9d3cd;white-space:nowrap;">
           <input type="checkbox" data-filter="reportExclVat" ${ui.reportExclVat?'checked':''} style="accent-color:#c1622b;">
           KDV hariç hesapla
@@ -1813,6 +1907,7 @@ function renderRapor(){
       <div style="font-size:12px;margin-top:6px;">
         Dönem: ${escapeHtml(periodLabelForPrint)} &nbsp;|&nbsp;
         Firma: ${escapeHtml(reportCompanyLabel)} &nbsp;|&nbsp;
+        MF ayı: ${ui.reportBonusBy==='delivery' ? 'Teslim ayına göre' : 'Ait olduğu aya göre'} &nbsp;|&nbsp;
         Hesap: ${escapeHtml(vatModeLabel)} &nbsp;|&nbsp;
         Çıktı tarihi: ${printedAtStr}
       </div>
@@ -1888,6 +1983,18 @@ function renderVeri(){
       <div id="backupStatus" class="hint"></div>
       <div id="backupList" style="margin-top:10px;"></div>
     </div>
+    <div class="card" style="max-width:640px;margin-top:16px;border:1px solid var(--brick)">
+      <h2>${NEW_YEAR} için yeni yıl başlangıcı</h2>
+      <p class="hint" style="margin-top:0;">Yıl değişince faturaları ve MF ürün kayıtlarını silip temiz bir veri girişine başlamak içindir. Şu an: ${data.companies.length} firma · ${data.invoices.length} fatura · ${data.bonuses.length} MF kaydı.</p>
+      <label class="toggle-check" style="margin:8px 0;">
+        <input type="checkbox" data-year-keep-companies checked>
+        Firmaları koru (firma adları ve MF oranları kalsın)
+      </label>
+      <p class="hint" style="margin-top:0;">Sıfırlamadan önce otomatik olarak buluta tarihli bir yedek alınır ve bilgisayarınıza .json dosyası indirilir. Yedek alınamazsa hiçbir veri silinmez. Eski yılın verilerine yedek listesinden ulaşabilirsiniz.</p>
+      <div class="btn-row">
+        <button class="btn btn-primary" style="background:var(--brick)" data-year-reset>🗓️ ${NEW_YEAR} için verileri sıfırla</button>
+      </div>
+    </div>
   `;
 }
 
@@ -1949,6 +2056,9 @@ function attachHandlers(){
     ui.reportCompany = e.target.value; render();
   });
 
+  const reportBonusByFilter = app.querySelector('[data-filter="reportBonusBy"]');
+  if(reportBonusByFilter) reportBonusByFilter.addEventListener('change', e=>{ ui.reportBonusBy = e.target.value; ui.reportUnchecked = {}; render(); });
+
   const reportExclVatFilter = app.querySelector('[data-filter="reportExclVat"]');
   if(reportExclVatFilter) reportExclVatFilter.addEventListener('change', e=>{ ui.reportExclVat = e.target.checked; render(); });
 
@@ -1985,6 +2095,8 @@ function attachHandlers(){
 
   const backupBtn = app.querySelector('[data-backup-cloud]');
   if(backupBtn) backupBtn.addEventListener('click', cloudBackup);
+  const yearResetBtn = app.querySelector('[data-year-reset]');
+  if(yearResetBtn) yearResetBtn.addEventListener('click', startNewYear);
   if(ui.tab==='veri') loadBackupList();
 
   // Company form
